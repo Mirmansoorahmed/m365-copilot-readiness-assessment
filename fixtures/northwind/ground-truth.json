@@ -1,0 +1,93 @@
+{
+  "decoys": [
+    {
+      "note": "anonymous link on public content",
+      "rule_id": "R003",
+      "target_id": "it-intranet-brochure"
+    },
+    {
+      "note": "IBAN-like string that fails the checksum",
+      "rule_id": "R006",
+      "target_id": "it-sales-refunds"
+    },
+    {
+      "note": "link for named people only",
+      "rule_id": "R002",
+      "target_id": "it-sales-proposal-named"
+    },
+    {
+      "note": "link for named people only",
+      "rule_id": "R003",
+      "target_id": "it-sales-proposal-named"
+    },
+    {
+      "note": "broken inheritance but narrowed to a sub-group of the site",
+      "rule_id": "R004",
+      "target_id": "it-finance-controlling-only"
+    },
+    {
+      "note": "Steuer-ID present but already labelled Highly Confidential",
+      "rule_id": "R006",
+      "target_id": "it-hr-master-export"
+    }
+  ],
+  "expected_findings": [
+    {
+      "note": "organization-wide link on internal content (medium)",
+      "rule_id": "R002",
+      "target_id": "it-sales-partner-faq"
+    },
+    {
+      "note": "anonymous link on highly confidential content",
+      "rule_id": "R003",
+      "target_id": "it-finance-payment-run"
+    },
+    {
+      "note": "checksum-valid IBAN, no item label",
+      "rule_id": "R006",
+      "target_id": "it-finance-supplier-bank"
+    },
+    {
+      "note": "broken inheritance, shared with the whole nested Sales group",
+      "rule_id": "R004",
+      "target_id": "it-finance-budget-sales"
+    },
+    {
+      "note": "no owner, inactive > 180 days",
+      "rule_id": "R007",
+      "target_id": "site-research"
+    },
+    {
+      "note": "organization-wide link on confidential content",
+      "rule_id": "R002",
+      "target_id": "it-research-prototype"
+    },
+    {
+      "note": "direct grant to a guest who has not signed in since April",
+      "rule_id": "R004",
+      "target_id": "it-research-nda-results"
+    },
+    {
+      "note": "direct grant to a guest who has not signed in since April",
+      "rule_id": "R005",
+      "target_id": "it-research-nda-results"
+    },
+    {
+      "note": "no label, no site default, no SIT hint: sensitivity unknown",
+      "rule_id": "R008",
+      "target_id": "it-research-scratch"
+    },
+    {
+      "note": "EEEU added on one file",
+      "rule_id": "R001",
+      "target_id": "it-hr-salary-bands"
+    },
+    {
+      "note": "EEEU added on one file",
+      "rule_id": "R004",
+      "target_id": "it-hr-salary-bands"
+    }
+  ],
+  "seed": 7,
+  "tenant": "Northwind Advisory (synthetic)"
+}

@@ -1,0 +1,258 @@
+{
+  "container_labels": [
+    {
+      "label_id": "lbl-public",
+      "site_id": "site-intranet"
+    },
+    {
+      "label_id": "lbl-general",
+      "site_id": "site-sales"
+    },
+    {
+      "label_id": "lbl-confidential",
+      "site_id": "site-finance"
+    },
+    {
+      "label_id": "lbl-highly-confidential",
+      "site_id": "site-hr"
+    },
+    {
+      "label_id": "lbl-highly-confidential",
+      "site_id": "site-works-council"
+    }
+  ],
+  "exported_at": "2026-11-28T06:00:00Z",
+  "item_labels": [
+    {
+      "item_id": "it-intranet-02",
+      "label_id": "lbl-public"
+    },
+    {
+      "item_id": "it-intranet-03",
+      "label_id": "lbl-public"
+    },
+    {
+      "item_id": "it-intranet-04",
+      "label_id": "lbl-public"
+    },
+    {
+      "item_id": "it-intranet-05",
+      "label_id": "lbl-public"
+    },
+    {
+      "item_id": "it-intranet-06",
+      "label_id": "lbl-public"
+    },
+    {
+      "item_id": "it-intranet-07",
+      "label_id": "lbl-public"
+    },
+    {
+      "item_id": "it-sales-02",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-sales-03",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-sales-04",
+      "label_id": "lbl-general"
+    },
+    {
+      "item_id": "it-sales-05",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-sales-06",
+      "label_id": "lbl-general"
+    },
+    {
+      "item_id": "it-sales-07",
+      "label_id": "lbl-general"
+    },
+    {
+      "item_id": "it-sales-08",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-sales-09",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-sales-10",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-finance-03",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-finance-04",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-finance-05",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-finance-06",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-finance-07",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-research-01",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-research-02",
+      "label_id": "lbl-general"
+    },
+    {
+      "item_id": "it-research-03",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-research-04",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-research-05",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-research-06",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-research-07",
+      "label_id": "lbl-general"
+    },
+    {
+      "item_id": "it-research-08",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-research-09",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-hr-02",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-hr-03",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-hr-06",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-hr-07",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-hr-08",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-works-council-01",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-works-council-02",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-works-council-03",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-works-council-04",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-works-council-05",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-works-council-06",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-works-council-07",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-works-council-10",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-intranet-brochure",
+      "label_id": "lbl-public"
+    },
+    {
+      "item_id": "it-sales-partner-faq",
+      "label_id": "lbl-general"
+    },
+    {
+      "item_id": "it-sales-proposal-named",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-finance-payment-run",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-finance-budget-sales",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-finance-controlling-only",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-research-prototype",
+      "label_id": "lbl-confidential"
+    },
+    {
+      "item_id": "it-research-nda-results",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-hr-salary-bands",
+      "label_id": "lbl-highly-confidential"
+    },
+    {
+      "item_id": "it-hr-master-export",
+      "label_id": "lbl-highly-confidential"
+    }
+  ],
+  "labels": [
+    {
+      "id": "lbl-public",
+      "name": "Public",
+      "tier": "public"
+    },
+    {
+      "id": "lbl-general",
+      "name": "General",
+      "tier": "internal"
+    },
+    {
+      "id": "lbl-confidential",
+      "name": "Confidential",
+      "tier": "confidential"
+    },
+    {
+      "id": "lbl-highly-confidential",
+      "name": "Highly Confidential",
+      "tier": "highly_confidential"
+    }
+  ],
+  "source": "Purview sensitivity label export (synthetic)"
+}

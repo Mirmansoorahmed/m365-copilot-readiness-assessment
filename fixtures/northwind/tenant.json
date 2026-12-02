@@ -1,0 +1,1210 @@
+{
+  "as_of": "2026-11-30",
+  "grants": [
+    {
+      "inherited_from": null,
+      "principal_id": "grp-it",
+      "role": "edit",
+      "target_id": "site-intranet"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "eeeu",
+      "role": "read",
+      "target_id": "site-intranet"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-sales",
+      "role": "edit",
+      "target_id": "site-sales"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "g01",
+      "role": "read",
+      "target_id": "site-sales"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-finance",
+      "role": "edit",
+      "target_id": "site-finance"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "g03",
+      "role": "read",
+      "target_id": "site-finance"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-research",
+      "role": "edit",
+      "target_id": "site-research"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-hr",
+      "role": "edit",
+      "target_id": "site-hr"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-works-council",
+      "role": "edit",
+      "target_id": "site-works-council"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-finance",
+      "role": "edit",
+      "target_id": "it-finance-budget-sales"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-sales",
+      "role": "read",
+      "target_id": "it-finance-budget-sales"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-finance-controlling",
+      "role": "edit",
+      "target_id": "it-finance-controlling-only"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-research",
+      "role": "edit",
+      "target_id": "it-research-nda-results"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "g04",
+      "role": "read",
+      "target_id": "it-research-nda-results"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "grp-hr",
+      "role": "edit",
+      "target_id": "it-hr-salary-bands"
+    },
+    {
+      "inherited_from": null,
+      "principal_id": "eeeu",
+      "role": "read",
+      "target_id": "it-hr-salary-bands"
+    }
+  ],
+  "items": [
+    {
+      "id": "it-intranet-01",
+      "label_id": null,
+      "path": "/Intranet/Shared Documents/Travel_policy_v1.pdf",
+      "site_id": "site-intranet",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-intranet-02",
+      "label_id": "lbl-public",
+      "path": "/Intranet/Shared Documents/Travel_policy_v2.pdf",
+      "site_id": "site-intranet",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-intranet-03",
+      "label_id": "lbl-public",
+      "path": "/Intranet/Shared Documents/Company_news_3.docx",
+      "site_id": "site-intranet",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-intranet-04",
+      "label_id": "lbl-public",
+      "path": "/Intranet/Shared Documents/Company_news_4.docx",
+      "site_id": "site-intranet",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-intranet-05",
+      "label_id": "lbl-public",
+      "path": "/Intranet/Shared Documents/Company_news_5.docx",
+      "site_id": "site-intranet",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-intranet-06",
+      "label_id": "lbl-public",
+      "path": "/Intranet/Shared Documents/Office_map_6.pdf",
+      "site_id": "site-intranet",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-intranet-07",
+      "label_id": "lbl-public",
+      "path": "/Intranet/Shared Documents/Travel_policy_v7.pdf",
+      "site_id": "site-intranet",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-01",
+      "label_id": null,
+      "path": "/Sales/Shared Documents/Pricing_sheet_1.xlsx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-02",
+      "label_id": "lbl-confidential",
+      "path": "/Sales/Shared Documents/Pipeline_review_2.pptx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-03",
+      "label_id": "lbl-confidential",
+      "path": "/Sales/Shared Documents/Account_plan_3.docx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-04",
+      "label_id": "lbl-general",
+      "path": "/Sales/Shared Documents/Proposal_4.docx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-05",
+      "label_id": "lbl-confidential",
+      "path": "/Sales/Shared Documents/Pricing_sheet_5.xlsx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-06",
+      "label_id": "lbl-general",
+      "path": "/Sales/Shared Documents/Pipeline_review_6.pptx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-07",
+      "label_id": "lbl-general",
+      "path": "/Sales/Shared Documents/Account_plan_7.docx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-08",
+      "label_id": "lbl-confidential",
+      "path": "/Sales/Shared Documents/Pricing_sheet_8.xlsx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-09",
+      "label_id": "lbl-confidential",
+      "path": "/Sales/Shared Documents/Proposal_9.docx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-10",
+      "label_id": "lbl-confidential",
+      "path": "/Sales/Shared Documents/Account_plan_10.docx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-01",
+      "label_id": null,
+      "path": "/Finance/Shared Documents/Forecast_1.xlsx",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-02",
+      "label_id": null,
+      "path": "/Finance/Shared Documents/Forecast_2.xlsx",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-03",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Finance/Shared Documents/Invoice_batch_3.csv",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-04",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Finance/Shared Documents/Audit_prep_4.docx",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-05",
+      "label_id": "lbl-confidential",
+      "path": "/Finance/Shared Documents/Audit_prep_5.docx",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-06",
+      "label_id": "lbl-confidential",
+      "path": "/Finance/Shared Documents/Cost_centre_report_6.xlsx",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-07",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Finance/Shared Documents/Invoice_batch_7.csv",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-01",
+      "label_id": "lbl-confidential",
+      "path": "/Research/Shared Documents/Lab_notebook_1.docx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-02",
+      "label_id": "lbl-general",
+      "path": "/Research/Shared Documents/Lab_notebook_2.docx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-03",
+      "label_id": "lbl-confidential",
+      "path": "/Research/Shared Documents/Test_results_3.xlsx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-04",
+      "label_id": "lbl-confidential",
+      "path": "/Research/Shared Documents/Test_results_4.xlsx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-05",
+      "label_id": "lbl-confidential",
+      "path": "/Research/Shared Documents/Test_results_5.xlsx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-06",
+      "label_id": "lbl-confidential",
+      "path": "/Research/Shared Documents/Test_results_6.xlsx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-07",
+      "label_id": "lbl-general",
+      "path": "/Research/Shared Documents/Test_results_7.xlsx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-08",
+      "label_id": "lbl-confidential",
+      "path": "/Research/Shared Documents/Design_review_8.pptx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-09",
+      "label_id": "lbl-confidential",
+      "path": "/Research/Shared Documents/Lab_notebook_9.docx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-01",
+      "label_id": null,
+      "path": "/HR/Shared Documents/Org_chart_1.pdf",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-02",
+      "label_id": "lbl-highly-confidential",
+      "path": "/HR/Shared Documents/Training_plan_2.xlsx",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-03",
+      "label_id": "lbl-highly-confidential",
+      "path": "/HR/Shared Documents/Training_plan_3.xlsx",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-04",
+      "label_id": null,
+      "path": "/HR/Shared Documents/Onboarding_checklist_4.docx",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-05",
+      "label_id": null,
+      "path": "/HR/Shared Documents/Training_plan_5.xlsx",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-06",
+      "label_id": "lbl-confidential",
+      "path": "/HR/Shared Documents/Training_plan_6.xlsx",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-07",
+      "label_id": "lbl-highly-confidential",
+      "path": "/HR/Shared Documents/Onboarding_checklist_7.docx",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-08",
+      "label_id": "lbl-confidential",
+      "path": "/HR/Shared Documents/Training_plan_8.xlsx",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-01",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Works council/Shared Documents/Minutes_1.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-02",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Works council/Shared Documents/Minutes_2.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-03",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Works council/Shared Documents/Agreement_draft_3.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-04",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Works council/Shared Documents/Minutes_4.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-05",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Works council/Shared Documents/Minutes_5.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-06",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Works council/Shared Documents/Agreement_draft_6.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-07",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Works council/Shared Documents/Minutes_7.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-08",
+      "label_id": null,
+      "path": "/Works council/Shared Documents/Agreement_draft_8.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-09",
+      "label_id": null,
+      "path": "/Works council/Shared Documents/Agreement_draft_9.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-works-council-10",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Works council/Shared Documents/Minutes_10.docx",
+      "site_id": "site-works-council",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-intranet-brochure",
+      "label_id": "lbl-public",
+      "path": "/Intranet/Shared Documents/Company_brochure_2027.pdf",
+      "site_id": "site-intranet",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-partner-faq",
+      "label_id": "lbl-general",
+      "path": "/Sales/Shared Documents/Partner_pricing_FAQ.docx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-refunds",
+      "label_id": null,
+      "path": "/Sales/Shared Documents/Customer_refund_notes.xlsx",
+      "site_id": "site-sales",
+      "text_sample": "Refund to account DE29132281718002390425 (typo, see ticket)",
+      "unique_permissions": false
+    },
+    {
+      "id": "it-sales-proposal-named",
+      "label_id": "lbl-confidential",
+      "path": "/Sales/Shared Documents/Proposal_Havel_named.docx",
+      "site_id": "site-sales",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-payment-run",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Finance/Shared Documents/Payment_run_week48.xlsx",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-supplier-bank",
+      "label_id": null,
+      "path": "/Finance/Shared Documents/Supplier_bank_details.csv",
+      "site_id": "site-finance",
+      "text_sample": "Supplier 4711; IBAN DE29132281718002390424; terms 30 days",
+      "unique_permissions": false
+    },
+    {
+      "id": "it-finance-budget-sales",
+      "label_id": "lbl-confidential",
+      "path": "/Finance/Shared Documents/Budget_2027_sales_view.xlsx",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": true
+    },
+    {
+      "id": "it-finance-controlling-only",
+      "label_id": "lbl-confidential",
+      "path": "/Finance/Shared Documents/Controlling_close_notes.docx",
+      "site_id": "site-finance",
+      "text_sample": null,
+      "unique_permissions": true
+    },
+    {
+      "id": "it-research-prototype",
+      "label_id": "lbl-confidential",
+      "path": "/Research/Shared Documents/Prototype_X_design_spec.docx",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": false
+    },
+    {
+      "id": "it-research-nda-results",
+      "label_id": "lbl-highly-confidential",
+      "path": "/Research/Shared Documents/Partner_NDA_lab_results.pdf",
+      "site_id": "site-research",
+      "text_sample": null,
+      "unique_permissions": true
+    },
+    {
+      "id": "it-research-scratch",
+      "label_id": null,
+      "path": "/Research/Shared Documents/scratch_notes.txt",
+      "site_id": "site-research",
+      "text_sample": "meeting notes, no figures",
+      "unique_permissions": false
+    },
+    {
+      "id": "it-hr-salary-bands",
+      "label_id": "lbl-highly-confidential",
+      "path": "/HR/Shared Documents/Salary_bands_2027.xlsx",
+      "site_id": "site-hr",
+      "text_sample": null,
+      "unique_permissions": true
+    },
+    {
+      "id": "it-hr-master-export",
+      "label_id": "lbl-highly-confidential",
+      "path": "/HR/Shared Documents/Employee_master_export.csv",
+      "site_id": "site-hr",
+      "text_sample": "Personnel no. 1043; Steuer-ID 96111489369",
+      "unique_permissions": false
+    }
+  ],
+  "links": [
+    {
+      "id": "lnk-01",
+      "scope": "anonymous",
+      "target_id": "it-intranet-brochure"
+    },
+    {
+      "id": "lnk-02",
+      "scope": "organization",
+      "target_id": "it-sales-partner-faq"
+    },
+    {
+      "id": "lnk-03",
+      "recipients": [
+        "u022",
+        "u023"
+      ],
+      "scope": "users",
+      "target_id": "it-sales-proposal-named"
+    },
+    {
+      "id": "lnk-04",
+      "scope": "anonymous",
+      "target_id": "it-finance-payment-run"
+    },
+    {
+      "id": "lnk-05",
+      "scope": "organization",
+      "target_id": "it-research-prototype"
+    }
+  ],
+  "principals": [
+    {
+      "department": "IT",
+      "display_name": "Ines Claassen",
+      "id": "u001",
+      "kind": "user"
+    },
+    {
+      "department": "IT",
+      "display_name": "Leonie Wendt",
+      "id": "u002",
+      "kind": "user"
+    },
+    {
+      "department": "IT",
+      "display_name": "Ole Nolte",
+      "id": "u003",
+      "kind": "user"
+    },
+    {
+      "department": "IT",
+      "display_name": "Elif Petersen",
+      "id": "u004",
+      "kind": "user"
+    },
+    {
+      "department": "HR",
+      "display_name": "Elif Thiele",
+      "id": "u005",
+      "kind": "user"
+    },
+    {
+      "department": "HR",
+      "display_name": "Vera Albers",
+      "id": "u006",
+      "kind": "user"
+    },
+    {
+      "department": "HR",
+      "display_name": "David Wendt",
+      "id": "u007",
+      "kind": "user"
+    },
+    {
+      "department": "HR",
+      "display_name": "Jonas Albers",
+      "id": "u008",
+      "kind": "user"
+    },
+    {
+      "department": "HR",
+      "display_name": "Zoe Lindner",
+      "id": "u009",
+      "kind": "user"
+    },
+    {
+      "department": "HR",
+      "display_name": "Rana Dietz",
+      "id": "u010",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Elif Claassen",
+      "id": "u011",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Jonas Claassen",
+      "id": "u012",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Stefan Imhof",
+      "id": "u013",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Vera Seidel",
+      "id": "u014",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Uwe Seidel",
+      "id": "u015",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Anna Imhof",
+      "id": "u016",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Katrin Kruse",
+      "id": "u017",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Timo Roth",
+      "id": "u018",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Zoe Imhof",
+      "id": "u019",
+      "kind": "user"
+    },
+    {
+      "department": "Finance",
+      "display_name": "Malte Falk",
+      "id": "u020",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Anna Gerlach",
+      "id": "u021",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Sina Nolte",
+      "id": "u022",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Anna Ulrich",
+      "id": "u023",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Felix Eckert",
+      "id": "u024",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Tara Hoff",
+      "id": "u025",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Hannes Wendt",
+      "id": "u026",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Hannes Jansen",
+      "id": "u027",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Greta Albers",
+      "id": "u028",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Kemal Brandt",
+      "id": "u029",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Tara Voss",
+      "id": "u030",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Ben Albers",
+      "id": "u031",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Zoe Claassen",
+      "id": "u032",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Ines Petersen",
+      "id": "u033",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Greta Brandt",
+      "id": "u034",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Malte Quast",
+      "id": "u035",
+      "kind": "user"
+    },
+    {
+      "department": "Sales",
+      "display_name": "Zoe Falk",
+      "id": "u036",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Kemal Roth",
+      "id": "u037",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Vera Mertens",
+      "id": "u038",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Elif Falk",
+      "id": "u039",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Ben Gerlach",
+      "id": "u040",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Greta Jansen",
+      "id": "u041",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Frieda Albers",
+      "id": "u042",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Yusuf Wendt",
+      "id": "u043",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Stefan Mertens",
+      "id": "u044",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Lars Seidel",
+      "id": "u045",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Niklas Gerlach",
+      "id": "u046",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Frieda Kruse",
+      "id": "u047",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Greta Ulrich",
+      "id": "u048",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Kemal Dietz",
+      "id": "u049",
+      "kind": "user"
+    },
+    {
+      "department": "Research",
+      "display_name": "Elif Lindner",
+      "id": "u050",
+      "kind": "user"
+    },
+    {
+      "display_name": "Guest · agency partner",
+      "id": "g01",
+      "kind": "guest",
+      "last_sign_in": "2026-11-21"
+    },
+    {
+      "display_name": "Guest · auditor",
+      "id": "g02",
+      "kind": "guest",
+      "last_sign_in": "2026-11-12"
+    },
+    {
+      "display_name": "Guest · tax advisor",
+      "id": "g03",
+      "kind": "guest",
+      "last_sign_in": "2026-10-30"
+    },
+    {
+      "display_name": "Guest · former lab partner",
+      "id": "g04",
+      "kind": "guest",
+      "last_sign_in": "2026-04-02"
+    },
+    {
+      "display_name": "Guest · old freelancer",
+      "id": "g05",
+      "kind": "guest",
+      "last_sign_in": "2026-03-15"
+    },
+    {
+      "display_name": "Guest · event agency",
+      "id": "g06",
+      "kind": "guest",
+      "last_sign_in": "2026-05-20"
+    },
+    {
+      "display_name": "IT",
+      "id": "grp-it",
+      "kind": "group",
+      "members": [
+        "u001",
+        "u002",
+        "u003",
+        "u004"
+      ]
+    },
+    {
+      "display_name": "HR",
+      "id": "grp-hr",
+      "kind": "group",
+      "members": [
+        "u005",
+        "u006",
+        "u007",
+        "u008",
+        "u009",
+        "u010"
+      ]
+    },
+    {
+      "display_name": "Finance · AP",
+      "id": "grp-finance-ap",
+      "kind": "group",
+      "members": [
+        "u011",
+        "u012",
+        "u013",
+        "u014",
+        "u015"
+      ]
+    },
+    {
+      "display_name": "Finance · Controlling",
+      "id": "grp-finance-controlling",
+      "kind": "group",
+      "members": [
+        "u016",
+        "u017",
+        "u018",
+        "u019",
+        "u020"
+      ]
+    },
+    {
+      "display_name": "Finance",
+      "id": "grp-finance",
+      "kind": "group",
+      "members": [
+        "grp-finance-ap",
+        "grp-finance-controlling"
+      ]
+    },
+    {
+      "display_name": "Sales · Key accounts",
+      "id": "grp-sales-key-accounts",
+      "kind": "group",
+      "members": [
+        "u021",
+        "u022",
+        "u023"
+      ]
+    },
+    {
+      "display_name": "Sales · DACH",
+      "id": "grp-sales-dach",
+      "kind": "group",
+      "members": [
+        "grp-sales-key-accounts",
+        "u024",
+        "u025",
+        "u026",
+        "u027",
+        "u028",
+        "u029",
+        "u030",
+        "u031",
+        "u032",
+        "u033",
+        "u034",
+        "u035",
+        "u036"
+      ]
+    },
+    {
+      "display_name": "Sales",
+      "id": "grp-sales",
+      "kind": "group",
+      "members": [
+        "grp-sales-dach"
+      ]
+    },
+    {
+      "display_name": "Research",
+      "id": "grp-research",
+      "kind": "group",
+      "members": [
+        "u037",
+        "u038",
+        "u039",
+        "u040",
+        "u041",
+        "u042",
+        "u043",
+        "u044",
+        "u045",
+        "u046",
+        "u047",
+        "u048",
+        "u049",
+        "u050"
+      ]
+    },
+    {
+      "display_name": "Works council",
+      "id": "grp-works-council",
+      "kind": "group",
+      "members": [
+        "u012",
+        "u017",
+        "u024",
+        "u034",
+        "u040"
+      ]
+    },
+    {
+      "display_name": "Everyone except external users",
+      "id": "eeeu",
+      "kind": "eeeu"
+    }
+  ],
+  "seed": 7,
+  "sites": [
+    {
+      "default_label_id": "lbl-public",
+      "department": "IT",
+      "id": "site-intranet",
+      "last_activity": "2026-11-27",
+      "member_groups": [
+        "grp-it"
+      ],
+      "name": "Intranet",
+      "owners": [
+        "u001"
+      ],
+      "selected_grant": true,
+      "wave": 1
+    },
+    {
+      "default_label_id": "lbl-general",
+      "department": "Sales",
+      "id": "site-sales",
+      "last_activity": "2026-11-29",
+      "member_groups": [
+        "grp-sales"
+      ],
+      "name": "Sales",
+      "owners": [
+        "u021"
+      ],
+      "selected_grant": true,
+      "wave": 1
+    },
+    {
+      "default_label_id": "lbl-confidential",
+      "department": "Finance",
+      "id": "site-finance",
+      "last_activity": "2026-11-28",
+      "member_groups": [
+        "grp-finance"
+      ],
+      "name": "Finance",
+      "owners": [
+        "u011"
+      ],
+      "selected_grant": true,
+      "wave": 2
+    },
+    {
+      "default_label_id": null,
+      "department": "Research",
+      "id": "site-research",
+      "last_activity": "2025-10-10",
+      "member_groups": [
+        "grp-research"
+      ],
+      "name": "Research",
+      "owners": [],
+      "selected_grant": true,
+      "wave": 2
+    },
+    {
+      "default_label_id": "lbl-highly-confidential",
+      "department": "HR",
+      "id": "site-hr",
+      "last_activity": "2026-11-26",
+      "member_groups": [
+        "grp-hr"
+      ],
+      "name": "HR",
+      "owners": [
+        "u005"
+      ],
+      "selected_grant": true,
+      "wave": 3
+    },
+    {
+      "default_label_id": "lbl-highly-confidential",
+      "department": "Works council",
+      "id": "site-works-council",
+      "last_activity": "2026-11-20",
+      "member_groups": [
+        "grp-works-council"
+      ],
+      "name": "Works council",
+      "owners": [
+        "u012"
+      ],
+      "selected_grant": false,
+      "wave": 3
+    }
+  ],
+  "tenant": "Northwind Advisory (synthetic)"
+}
