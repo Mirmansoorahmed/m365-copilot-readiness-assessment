@@ -129,3 +129,16 @@ def test_cli_retry_resumes_from_drill_checkpoint(tmp_path, capsys):
     run = json.loads((tmp_path / "retry" / "run.json").read_text())
     assert run["collector"]["read"] == ["site-sales"] and len(run["collector"]["from_checkpoint"]) == 5
     assert not run["partial_scan"] and run["siem"]["flushed_from_buffer"] > 0
+
+
+def test_retry_clears_stale_servicenow_queue(tmp_path):
+    """Regression: queued files from a failed run must not survive a later successful delivery."""
+    drill = tmp_path / "drill"
+    main(["assess", "--out", str(drill), "--run-id", "q1", "--servicenow-down"])
+    queue = drill / "state" / "servicenow-queue"
+    assert (queue / "change_requests.csv").exists()
+    main(["assess", "--out", str(tmp_path / "retry"), "--run-id", "q2", "--state-dir", str(drill / "state")])
+    run = json.loads((tmp_path / "retry" / "run.json").read_text())
+    assert run["servicenow"]["delivered"]
+    assert sorted(run["servicenow"]["cleared_from_queue"]) == ["change_requests.csv", "change_requests.json"]
+    assert not any(queue.iterdir())

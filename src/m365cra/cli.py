@@ -61,7 +61,8 @@ def print_summary(s, out: Path):
     sn = s["servicenow"]
     print(f"servicenow: {sn['records']} change requests, {sn['tasks']} tasks -> "
           f"{'hand-off folder' if sn['delivered'] else 'QUEUED locally (plan not advanced)'}"
-          f"; exported {len(sn['advanced'])}")
+          f"; exported {len(sn['advanced'])}"
+          + (f"; cleared {len(sn['cleared_from_queue'])} stale queued files" if sn.get("cleared_from_queue") else ""))
     sm = s["siem"]
     print(f"siem: {sm['events']} events -> " + ("delivered" + (f" (+{sm['flushed_from_buffer']} from buffer)"
           if sm.get("flushed_from_buffer") else "") if sm["delivered"] else

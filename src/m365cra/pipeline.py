@@ -138,7 +138,7 @@ def run(opts: Options) -> dict:
         "waves": {w: v["decision"] for w, v in gate["waves"].items()},
         "findings": rep["findings_by_severity"], "suppressed": len(assessment.suppressed),
         "plan_states": rep["plan"]["states"], "refused_decisions": refused,
-        "servicenow": {k: sn[k] for k in ("delivered", "records", "tasks", "advanced")},
+        "servicenow": {k: sn[k] for k in ("delivered", "records", "tasks", "advanced", "cleared_from_queue")},
         "siem": {k: v for k, v in siem.items() if k != "path"},
         "what_if": None if wi is None else {"high_before": wi["before"]["findings"]["high"],
                                             "high_after": wi["after"]["findings"]["high"],
