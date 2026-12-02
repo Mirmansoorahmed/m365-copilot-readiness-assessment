@@ -1,0 +1,62 @@
+# Exposure rule-set. Score = sensitivity x audience x reachability x modifiers.
+# The score ranks work; it is not ground truth. Change weights here, bump the version.
+ruleset: northwind
+version: 1.0.0
+
+weights:
+  sensitivity: {public: 1, internal: 2, confidential: 3, highly_confidential: 4, unknown: 4}
+  audience: {named_users: 1, department_group: 2, external_guest: 3, all_internal: 3, anonymous: 4}
+  reachability: {inherited_grant: 1.0, direct_grant: 1.0, sharing_link: 0.8, site_membership: 1.0}
+  modifiers: {guest_present: 1.2, broken_inheritance: 1.15, stale_site: 1.1, ownerless_site: 1.2}
+
+severity:   # score thresholds
+  high: 9
+  medium: 4
+
+limits:
+  stale_guest_days: 90
+  stale_site_days: 180
+  label_max_age_days: 30
+
+rules:
+  - id: R001
+    check: eeeu_on_sensitive
+    title: 'Everyone except external users can reach confidential content'
+    min_tier: confidential
+    action: remove_eeeu
+  - id: R002
+    check: org_link
+    title: Organization-wide sharing link on non-public content
+    min_tier: internal
+    action: replace_org_link
+  - id: R003
+    check: anonymous_link
+    title: Anonymous ("anyone") link on non-public content
+    min_tier: internal
+    action: remove_anonymous_link
+  - id: R004
+    check: broken_inheritance_outside_audience
+    title: Unique permissions reach people outside the site's audience
+    min_tier: confidential
+    action: restore_inheritance
+  - id: R005
+    check: stale_guest
+    title: Guest with no sign-in for 90+ days can reach confidential content
+    min_tier: confidential
+    action: remove_stale_guest
+  - id: R006
+    check: sit_without_label
+    title: Sensitive data pattern found, item not labelled Confidential or higher
+    min_tier: confidential
+    action: apply_label
+  - id: R007
+    check: ownerless_or_inactive_site
+    title: Site has no owner or no activity for 180+ days
+    min_tier: public
+    action: assign_owner
+  - id: R008
+    check: unknown_sensitivity
+    title: Sensitivity unknown, treated as high
+    min_tier: public
+    force_severity: high
+    action: classify_item
