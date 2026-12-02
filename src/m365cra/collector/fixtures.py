@@ -11,6 +11,17 @@ from m365cra.model import Grant, Item, Link, Owner, Principal, Site
 REPO_FIXTURES = Path(__file__).resolve().parents[3] / "fixtures" / "northwind"
 
 
+def default_fixture_dir(fallback_dir: str | Path) -> Path:
+    """The committed fixtures when running from the repo; otherwise generate the same
+    files (byte-identical, same seed) into ``fallback_dir``. Without this a normal
+    ``pip install`` found no label export and every site failed closed."""
+    if (REPO_FIXTURES / "tenant.json").exists():
+        return REPO_FIXTURES
+    from m365cra.fixtures.generator import write
+    write(fallback_dir, DEFAULT_SEED)
+    return Path(fallback_dir)
+
+
 def load_tenant(path: str | Path | None = None, seed: int | None = None) -> dict:
     if seed is not None:
         return generate(seed)["tenant.json"]

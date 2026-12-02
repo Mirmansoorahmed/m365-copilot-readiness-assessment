@@ -22,12 +22,14 @@ def _adapter(args):
 
 
 def cmd_assess(args) -> int:
-    from m365cra.collector.fixtures import REPO_FIXTURES
+    from m365cra.collector.fixtures import default_fixture_dir
     from m365cra.pipeline import Options, run
+    if args.source == "fixtures" and not args.fixtures:
+        args.fixtures = str(default_fixture_dir(Path(args.out) / "fixtures"))
     adapter = _adapter(args)
     labels = args.labels
     if labels is None and args.source == "fixtures" and not args.label_pack:
-        labels = Path(args.fixtures or REPO_FIXTURES) / "labels-purview.json"
+        labels = Path(args.fixtures) / "labels-purview.json"
     opts = Options(out=Path(args.out), adapter=adapter, labels_path=Path(labels) if labels else None,
                    label_pack=Path(args.label_pack) if args.label_pack else None, label_source=args.label_source,
                    ruleset=args.rule_set, approvals=args.approvals, exceptions=args.exceptions,

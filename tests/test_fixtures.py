@@ -62,3 +62,17 @@ def test_sit_hints_on_planted_items():
     assert sit_hints(by_id["it-hr-master-export"]["text_sample"])
     assert sit_hints(by_id["it-sales-refunds"]["text_sample"]) == ()     # checksum fails
     assert sit_hints(by_id["it-research-scratch"]["text_sample"]) == ()
+
+
+def test_default_run_works_without_the_repo_fixture_folder(tmp_path, monkeypatch):
+    """Regression: after a plain `pip install .` the committed folder is absent."""
+    from m365cra.cli import main
+    from m365cra.collector import fixtures as fx
+    monkeypatch.setattr(fx, "REPO_FIXTURES", tmp_path / "nowhere")
+    out = tmp_path / "run"
+    assert main(["assess", "--out", str(out), "--run-id", "pkg"]) == 0
+    run = json.loads((out / "run.json").read_text())
+    assert run["label_status"] == "fresh"
+    assert run["findings"] == {"high": 9, "medium": 2, "low": 0}
+    for name, obj in generate(7).items():
+        assert (out / "fixtures" / name).read_text() == dumps(obj)
