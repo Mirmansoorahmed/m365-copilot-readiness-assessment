@@ -1,6 +1,6 @@
 # Design — M365 Copilot Readiness Assessment
 
-Status: spec phase, 2 Dec 2026. Implementation has not started. All data is synthetic; no live tenant is claimed.
+Status: implemented 2 Dec 2026 (v0.1). All data is synthetic; no live tenant is claimed. Build status per task: `tasks.md`.
 
 This design realises `requirements.md` and aligns with the product brief (`DESIGN.md`) and the architecture diagram (`docs/architecture.png`). It defines the architecture, the canonical data model, the adapter interface and flags, the "no write" guarantee, the failure-mode handling, and the threat notes. `tasks.md` sequences the build.
 

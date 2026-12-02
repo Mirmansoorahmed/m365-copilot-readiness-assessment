@@ -1,6 +1,6 @@
 # Requirements — M365 Copilot Readiness Assessment
 
-Status: spec phase, 2 Dec 2026. Implementation has not started. All data is synthetic; no live tenant is claimed.
+Status: implemented 2 Dec 2026 (v0.1). All data is synthetic; no live tenant is claimed. Build status per task: `tasks.md`.
 
 This document captures user stories and acceptance criteria for the first release (v1). It aligns with `DESIGN.md` (the product brief) and `docs/architecture.png` (the target architecture). The companion `design.md` describes how these requirements are met; `tasks.md` sequences the work.
 
