@@ -90,7 +90,8 @@ def run(opts: Options) -> dict:
             "tool_version": __version__, **opts.extra_meta}
     audit.append("run_start", **meta)
 
-    snap = Collector(opts.adapter, checkpoint=opts.checkpoint or out / "checkpoint.json", audit=audit).run()
+    collector = Collector(opts.adapter, checkpoint=opts.checkpoint or out / "checkpoint.json", audit=audit)
+    snap = collector.run()
     labels = load_labels(opts, snap.as_of, rs.limits["label_max_age_days"], opts.adapter)
     audit.append("labels", status=labels.status, detail=labels.detail)
 
@@ -131,7 +132,8 @@ def run(opts: Options) -> dict:
     (out / "plan.json").write_text(json.dumps([a.to_dict() for a in plan], indent=2) + "\n")
     (out / "findings.json").write_text(json.dumps(rep["findings"], indent=2) + "\n")
     summary = {
-        "meta": meta, "partial_scan": snap.partial_scan, "label_status": labels.status,
+        "meta": meta, "partial_scan": snap.partial_scan,
+        "collector": {"read": collector.read, "from_checkpoint": collector.resumed}, "label_status": labels.status,
         "sites": {d["name"]: d["decision"] for d in gate["sites"].values()},
         "waves": {w: v["decision"] for w, v in gate["waves"].items()},
         "findings": rep["findings_by_severity"], "suppressed": len(assessment.suppressed),

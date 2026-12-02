@@ -118,3 +118,14 @@ def test_operations_doc_names_spofs_and_runbook():
         assert spof in text
     assert "## Runbook: app registration and certificate" in text
     assert "Rotation" in text and "Recovery" in text
+
+
+def test_cli_retry_resumes_from_drill_checkpoint(tmp_path, capsys):
+    drill = tmp_path / "drill"
+    main(["assess", "--out", str(drill), "--run-id", "d1", "--simulate-throttle", "site-sales", "--siem-down"])
+    capsys.readouterr()
+    main(["assess", "--out", str(tmp_path / "retry"), "--run-id", "d2", "--checkpoint",
+          str(drill / "checkpoint.json"), "--state-dir", str(drill / "state")])
+    run = json.loads((tmp_path / "retry" / "run.json").read_text())
+    assert run["collector"]["read"] == ["site-sales"] and len(run["collector"]["from_checkpoint"]) == 5
+    assert not run["partial_scan"] and run["siem"]["flushed_from_buffer"] > 0

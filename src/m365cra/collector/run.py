@@ -25,6 +25,8 @@ class Collector:
         self.adapter = adapter
         self.checkpoint = Path(checkpoint) if checkpoint else None
         self.audit = audit
+        self.read: list = []         # sites read in this run
+        self.resumed: list = []      # sites taken from the checkpoint
 
     def _log(self, kind, **data):
         if self.audit is not None:
@@ -52,7 +54,9 @@ class Collector:
         for site in sites:
             prev = state["sites"].get(site.id)
             if prev and prev["status"] in ("assessed", "not_assessed"):
+                self.resumed.append(site.id)
                 continue
+            self.read.append(site.id)
             try:
                 items = list(self.adapter.list_items(site.id))
                 grants = list(self.adapter.list_grants(site.id))

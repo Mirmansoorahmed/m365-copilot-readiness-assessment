@@ -35,7 +35,9 @@ def cmd_assess(args) -> int:
                    ruleset=args.rule_set, approvals=args.approvals, exceptions=args.exceptions,
                    whatif=not args.no_what_if, run_id=args.run_id,
                    servicenow_available=not args.servicenow_down, siem_available=not args.siem_down,
-                   pseudonymise=not args.show_names)
+                   pseudonymise=not args.show_names,
+                   checkpoint=Path(args.checkpoint) if args.checkpoint else None,
+                   state_dir=Path(args.state_dir) if args.state_dir else None)
     s = run(opts)
     print_summary(s, Path(args.out))
     return 0
@@ -44,7 +46,8 @@ def cmd_assess(args) -> int:
 def print_summary(s, out: Path):
     m = s["meta"]
     print(f"run {m['run_id']}  rule-set {m['ruleset']}  git {m['git_sha']}  source {m['source']}")
-    print(f"scan: {'PARTIAL' if s['partial_scan'] else 'complete'}   label import: {s['label_status']}")
+    print(f"scan: {'PARTIAL' if s['partial_scan'] else 'complete'}   label import: {s['label_status']}   "
+          f"sites read {len(s['collector']['read'])}, from checkpoint {len(s['collector']['from_checkpoint'])}")
     print("site decisions:")
     for name, d in s["sites"].items():
         print(f"  {name:<14} {d}")
@@ -115,6 +118,8 @@ def build_parser():
     a.add_argument("--no-what-if", action="store_true")
     a.add_argument("--run-id")
     a.add_argument("--out", default="out/latest")
+    a.add_argument("--checkpoint", help="collector checkpoint file (default: <out>/checkpoint.json)")
+    a.add_argument("--state-dir", help="queue and SIEM buffer folder (default: <out>/state)")
     a.add_argument("--simulate-throttle", nargs="*", metavar="SITE_ID", help="fixtures only")
     a.add_argument("--servicenow-down", action="store_true", help="simulate the ServiceNow hand-off being down")
     a.add_argument("--siem-down", action="store_true", help="simulate SIEM ingest being down")
