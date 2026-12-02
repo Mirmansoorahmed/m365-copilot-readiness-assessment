@@ -1,0 +1,14 @@
+# Optional Graph adapter configuration (placeholders only; never commit real values).
+# The customer admin creates the app with Sites.Selected and grants "read" per site.
+tenant_id: "00000000-0000-0000-0000-000000000000"
+client_id: "00000000-0000-0000-0000-000000000000"
+certificate_path: "/run/secrets/m365cra-cert.pem"    # private key from the secret store at runtime
+certificate_thumbprint: "REPLACE_ME"
+tenant_name: "Northwind Advisory"
+internal_domains: ["northwind.example"]
+site_ids:
+  - "northwind.sharepoint.com,00000000-0000-0000-0000-000000000001,00000000-0000-0000-0000-000000000002"
+member_groups: {}       # site id -> [group ids] that form the intended audience
+waves: {}               # site id -> rollout wave
+label_tiers: {}         # graph-extract only: label id -> public|internal|confidential|highly_confidential
+expand_groups: false    # true needs GroupMember.Read.All (read-only); off by default
