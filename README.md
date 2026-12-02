@@ -1,5 +1,7 @@
 # M365 Copilot Readiness Assessment
 
+[![ci](https://github.com/Mirmansoorahmed/m365-copilot-readiness-assessment/actions/workflows/ci.yml/badge.svg)](https://github.com/Mirmansoorahmed/m365-copilot-readiness-assessment/actions/workflows/ci.yml)
+
 **Problem.** Microsoft 365 Copilot answers from everything a user can already open. Years of "Everyone" grants, organisation-wide and anonymous links, stale guests, broken inheritance and unlabelled files turn into Copilot answers on day one. Most companies cannot say, site by site, whether it is safe to switch Copilot on.
 
 **What it does.** A read-only assessment that finds oversharing, scores it with explainable rules (sensitivity × audience × reachability), proposes a remediation plan that a named person must approve, and hands the work to the systems the company already runs: ServiceNow change requests, Sentinel-style SIEM events and a go/no-go readiness report per site and rollout wave. It never changes a permission, and every gap fails closed (a site it cannot read is "not assessed", never a go).
