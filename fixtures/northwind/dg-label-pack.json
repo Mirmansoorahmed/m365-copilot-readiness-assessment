@@ -1,0 +1,690 @@
+{
+  "generated_at": "2026-11-27T05:00:00Z",
+  "labels": [
+    {
+      "asset_id": "site-intranet",
+      "classification": [
+        "public",
+        "fit_for_ai"
+      ],
+      "field": "site",
+      "fit_for_ai": true,
+      "owner": "Data Owner (IT)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (IT)"
+    },
+    {
+      "asset_id": "site-sales",
+      "classification": [
+        "master.sales",
+        "fit_for_ai"
+      ],
+      "field": "site",
+      "fit_for_ai": true,
+      "owner": "Data Owner (Sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (Sales)"
+    },
+    {
+      "asset_id": "site-finance",
+      "classification": [
+        "confidential.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "site",
+      "fit_for_ai": false,
+      "owner": "Data Owner (Finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (Finance)"
+    },
+    {
+      "asset_id": "site-hr",
+      "classification": [
+        "pii.hr",
+        "not_fit_for_ai"
+      ],
+      "field": "site",
+      "fit_for_ai": false,
+      "owner": "Data Owner (HR)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (HR)"
+    },
+    {
+      "asset_id": "site-works-council",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "site",
+      "fit_for_ai": false,
+      "owner": "Data Owner (Works council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (Works council)"
+    },
+    {
+      "asset_id": "it-intranet-02",
+      "classification": [
+        "public",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (it)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (it)"
+    },
+    {
+      "asset_id": "it-intranet-03",
+      "classification": [
+        "public",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (it)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (it)"
+    },
+    {
+      "asset_id": "it-intranet-04",
+      "classification": [
+        "public",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (it)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (it)"
+    },
+    {
+      "asset_id": "it-intranet-05",
+      "classification": [
+        "public",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (it)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (it)"
+    },
+    {
+      "asset_id": "it-intranet-06",
+      "classification": [
+        "public",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (it)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (it)"
+    },
+    {
+      "asset_id": "it-intranet-07",
+      "classification": [
+        "public",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (it)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (it)"
+    },
+    {
+      "asset_id": "it-sales-02",
+      "classification": [
+        "confidential.sales",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-03",
+      "classification": [
+        "confidential.sales",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-04",
+      "classification": [
+        "master.sales",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-05",
+      "classification": [
+        "confidential.sales",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-06",
+      "classification": [
+        "master.sales",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-07",
+      "classification": [
+        "master.sales",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-08",
+      "classification": [
+        "confidential.sales",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-09",
+      "classification": [
+        "confidential.sales",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-10",
+      "classification": [
+        "confidential.sales",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-finance-03",
+      "classification": [
+        "pii.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (finance)"
+    },
+    {
+      "asset_id": "it-finance-04",
+      "classification": [
+        "pii.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (finance)"
+    },
+    {
+      "asset_id": "it-finance-05",
+      "classification": [
+        "confidential.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (finance)"
+    },
+    {
+      "asset_id": "it-finance-06",
+      "classification": [
+        "confidential.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (finance)"
+    },
+    {
+      "asset_id": "it-finance-07",
+      "classification": [
+        "pii.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (finance)"
+    },
+    {
+      "asset_id": "it-research-01",
+      "classification": [
+        "confidential.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-02",
+      "classification": [
+        "master.research",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-03",
+      "classification": [
+        "confidential.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-04",
+      "classification": [
+        "confidential.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-05",
+      "classification": [
+        "confidential.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-06",
+      "classification": [
+        "confidential.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-07",
+      "classification": [
+        "master.research",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-08",
+      "classification": [
+        "confidential.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-09",
+      "classification": [
+        "confidential.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-hr-02",
+      "classification": [
+        "pii.hr",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (hr)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (hr)"
+    },
+    {
+      "asset_id": "it-hr-03",
+      "classification": [
+        "pii.hr",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (hr)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (hr)"
+    },
+    {
+      "asset_id": "it-hr-06",
+      "classification": [
+        "confidential.hr",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (hr)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (hr)"
+    },
+    {
+      "asset_id": "it-hr-07",
+      "classification": [
+        "pii.hr",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (hr)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (hr)"
+    },
+    {
+      "asset_id": "it-hr-08",
+      "classification": [
+        "confidential.hr",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (hr)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (hr)"
+    },
+    {
+      "asset_id": "it-works-council-01",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (works_council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (works_council)"
+    },
+    {
+      "asset_id": "it-works-council-02",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (works_council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (works_council)"
+    },
+    {
+      "asset_id": "it-works-council-03",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (works_council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (works_council)"
+    },
+    {
+      "asset_id": "it-works-council-04",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (works_council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (works_council)"
+    },
+    {
+      "asset_id": "it-works-council-05",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (works_council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (works_council)"
+    },
+    {
+      "asset_id": "it-works-council-06",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (works_council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (works_council)"
+    },
+    {
+      "asset_id": "it-works-council-07",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (works_council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (works_council)"
+    },
+    {
+      "asset_id": "it-works-council-10",
+      "classification": [
+        "pii.works_council",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (works_council)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (works_council)"
+    },
+    {
+      "asset_id": "it-intranet-brochure",
+      "classification": [
+        "public",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (it)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (it)"
+    },
+    {
+      "asset_id": "it-sales-partner-faq",
+      "classification": [
+        "master.sales",
+        "fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": true,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-sales-proposal-named",
+      "classification": [
+        "confidential.sales",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (sales)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (sales)"
+    },
+    {
+      "asset_id": "it-finance-payment-run",
+      "classification": [
+        "pii.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (finance)"
+    },
+    {
+      "asset_id": "it-finance-budget-sales",
+      "classification": [
+        "confidential.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (finance)"
+    },
+    {
+      "asset_id": "it-finance-controlling-only",
+      "classification": [
+        "confidential.finance",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (finance)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (finance)"
+    },
+    {
+      "asset_id": "it-research-prototype",
+      "classification": [
+        "confidential.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-research-nda-results",
+      "classification": [
+        "pii.research",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (research)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (research)"
+    },
+    {
+      "asset_id": "it-hr-salary-bands",
+      "classification": [
+        "pii.hr",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (hr)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (hr)"
+    },
+    {
+      "asset_id": "it-hr-master-export",
+      "classification": [
+        "pii.hr",
+        "not_fit_for_ai"
+      ],
+      "field": "*",
+      "fit_for_ai": false,
+      "owner": "Data Owner (hr)",
+      "policy_version": "1.0.0",
+      "steward": "Data Steward (hr)"
+    }
+  ],
+  "pack_version": "1.0.0"
+}

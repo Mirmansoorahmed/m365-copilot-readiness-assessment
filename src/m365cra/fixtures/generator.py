@@ -241,8 +241,24 @@ def generate(seed: int = DEFAULT_SEED) -> dict:
                              for s in sites if s["default_label_id"]],
         "item_labels": [{"item_id": i["id"], "label_id": i["label_id"]} for i in items if i["label_id"]],
     }
+    dept_of = {s["id"]: s["department"].lower().replace(" ", "_") for s in sites}
+    tags_for = {"highly_confidential": lambda d: ["pii." + d, "not_fit_for_ai"],
+                "confidential": lambda d: ["confidential." + d, "not_fit_for_ai"],
+                "internal": lambda d: ["master." + d, "fit_for_ai"],
+                "public": lambda d: ["public", "fit_for_ai"]}
+    tier_of = {l["id"]: l["tier"] for l in LABEL_CATALOGUE}
+    rows = [{"asset_id": s["id"], "field": "site", "classification": tags_for[tier_of[s["default_label_id"]]](dept_of[s["id"]]),
+             "owner": f"Data Owner ({s['department']})", "steward": f"Data Steward ({s['department']})",
+             "fit_for_ai": tier_of[s["default_label_id"]] in ("public", "internal"), "policy_version": "1.0.0"}
+            for s in sites if s["default_label_id"]]
+    rows += [{"asset_id": i["id"], "field": "*", "classification": tags_for[tier_of[i["label_id"]]](dept_of[i["site_id"]]),
+              "owner": f"Data Owner ({dept_of[i['site_id']]})", "steward": f"Data Steward ({dept_of[i['site_id']]})",
+              "fit_for_ai": tier_of[i["label_id"]] in ("public", "internal"), "policy_version": "1.0.0"}
+             for i in items if i["label_id"]]
+    dg_pack = {"pack_version": "1.0.0", "generated_at": "2026-11-27T05:00:00Z", "labels": rows}
     truth = {"tenant": TENANT, "seed": seed, "expected_findings": ground_truth, "decoys": decoys}
-    return {"tenant.json": tenant, "labels-purview.json": label_export, "ground-truth.json": truth}
+    return {"tenant.json": tenant, "labels-purview.json": label_export, "ground-truth.json": truth,
+            "dg-label-pack.json": dg_pack}
 
 
 def dumps(obj) -> str:
