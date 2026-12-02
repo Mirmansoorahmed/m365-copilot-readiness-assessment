@@ -1,0 +1,32 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install (core only, no cloud extras)
+        run: pip install -e ".[dev]"
+      - name: Check that no cloud SDK is installed
+        run: python -c "import importlib.util as u, sys; sys.exit(any(u.find_spec(m) for m in ('msal','requests')))"
+      - name: Tests (includes the read-only verb test and the secret scan)
+        run: pytest -v
+      - name: Offline demo run
+        run: |
+          m365cra eval
+          m365cra assess --out out/ci --run-id ci --approvals examples/approvals.yaml
+          m365cra verify-audit out/ci/audit.jsonl
