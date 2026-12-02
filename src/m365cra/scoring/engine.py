@@ -183,7 +183,7 @@ class Engine:
                         out.append(self._finding(rule, site, item.id, tier, r.audience(direct), "direct_grant",
                                                  imods, [f"unique permissions; outside the site audience: "
                                                          f"{', '.join(who)}",
-                                                         f"{len(outside)} people outside the intended audience",
+                                                         f"people outside the intended audience: {len(outside)}",
                                                          lab_ev, item.path], len(outside)))
 
                 rule = rules.get("stale_guest")
