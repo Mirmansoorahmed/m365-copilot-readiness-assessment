@@ -1,0 +1,13 @@
+# Recorded human decisions for the demo run (fictional roles, no real people).
+# Decisions reference stable finding ids. Anything not listed stays "proposed".
+roster:
+  primary: "CISO, Northwind Advisory (role)"
+  deputy: "Head of IT Workplace (role)"
+  primary_available: true
+  deputy_available: true
+decisions:
+  - {finding_id: F-7717df4a, approver: "CISO, Northwind Advisory (role)", decision: approve}   # HR: EEEU on salary bands
+  - {finding_id: F-4091fcda, approver: "CISO, Northwind Advisory (role)", decision: approve}   # Finance: anonymous link
+  - {finding_id: F-134679fd, approver: "CISO, Northwind Advisory (role)", decision: approve}   # Research: restore inheritance
+  - {finding_id: F-3de5ecf0, approver: "Head of IT Workplace (role)", decision: approve}       # Research: stale guest
+  - {finding_id: F-af6fb0da, approver: "Project manager (role)", decision: approve}            # not on the roster: refused

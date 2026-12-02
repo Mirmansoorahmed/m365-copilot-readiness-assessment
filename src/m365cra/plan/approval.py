@@ -54,15 +54,16 @@ def apply_decisions(plan, roster: Roster | None, decisions=()) -> list[str]:
     notes = []
     approvers = roster.available() if roster else []
     by_id = {a.id: a for a in plan}
+    by_id.update({a.finding_id: a for a in plan})
     if not approvers:
         for a in plan:
             if a.state == "proposed":
                 move(a, "blocked", "no approver available: nothing is auto-approved")
     for d in decisions:
-        a = by_id.get(d.get("action_id"))
+        a = by_id.get(d.get("action_id") or d.get("finding_id"))
         who = (d.get("approver") or "").strip()
         if a is None:
-            notes.append(f"decision for unknown action {d.get('action_id')!r} ignored")
+            notes.append(f"decision for unknown action {d.get('action_id') or d.get('finding_id')!r} ignored")
             continue
         if who not in approvers:
             notes.append(f"{a.id}: decision by {who or 'nobody'!r} refused (not an available named approver)")
