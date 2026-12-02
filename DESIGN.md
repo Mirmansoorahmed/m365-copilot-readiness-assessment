@@ -70,6 +70,24 @@ ISO/IEC 27001:2022 Annex A 5.12, 5.13, 5.15, 5.18, 8.3, 8.12, 5.34 (plus 5.14, 5
 
 ---
 
+## 6. Failure modes and review agenda
+
+The assessment is read-only and **fails closed**. A gap, a missed site, or a blocked approval is a **no-go**, never a silent go. These paths must be designed, tested, and shown on the architecture diagram (`docs/architecture.png`).
+
+| Failure | What happens |
+|---|---|
+| Graph API throttled or unavailable | Checkpoint and resume. The readiness report flags a **partial scan**. |
+| `Sites.Selected` grant missing for a site | The site is marked **not assessed**. It must not count as a go. |
+| Label import missing or stale (Purview / DG label-pack) | Sensitivity falls back to **unknown**, treated as **high**. That is a no-go. |
+| ServiceNow unavailable | Export files are **queued locally**. The plan stays **proposed**. |
+| SIEM ingest down | Events are **buffered to a local file**. |
+| Approver absent | **No auto-approve.** The item stays blocked. |
+
+**Single points of failure** (no redundancy today): a single collector run, a single app registration / certificate, a single approver, and the scoring engine.
+
+**Review agenda** (from those marks): (1) recovery and rotation for the app registration / certificate; (2) checkpoint, resume, and a partial-scan flag for a single collector run; (3) pin the scoring rule-set version, and confirm unknown sensitivity is treated as high / no-go; (4) name a deputy approver, and confirm absence never auto-approves.
+
+
 # Appendix
 
 ## A. Control mapping
