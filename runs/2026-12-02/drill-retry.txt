@@ -1,0 +1,17 @@
+run drill-retry-2026-12-02  rule-set northwind@1.0.0  git f1b7f4c46dee  source fixtures
+scan: complete   label import: fresh   sites read 1, from checkpoint 5
+site decisions:
+  Intranet       go
+  Sales          go
+  Finance        no-go
+  Research       no-go
+  HR             no-go
+  Works council  not assessed
+waves: wave 1 go, wave 2 no-go, wave 3 no-go
+findings: 9 high, 2 medium, 0 low
+plan: exported 4, proposed 7
+  refused: A-07: decision by 'Project manager (role)' refused (not an available named approver)
+servicenow: 11 change requests, 22 tasks -> hand-off folder; exported 4; cleared 2 stale queued files
+siem: 35 events -> delivered (+17 from buffer)
+what-if (in memory): high findings 9 -> 0; intranet go, sales go, finance go, research go, hr go, works-council not assessed
+report: runs/2026-12-02/drill-retry/readiness-report.md

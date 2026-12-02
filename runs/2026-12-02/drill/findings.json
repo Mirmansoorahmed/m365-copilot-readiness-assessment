@@ -1,0 +1,351 @@
+[
+  {
+    "id": "F-134679fd",
+    "rule": "R004",
+    "title": "Unique permissions reach people outside the site's audience",
+    "site": "site-research",
+    "target": "it-research-nda-results",
+    "severity": "high",
+    "score": 21.86,
+    "sensitivity": "highly_confidential",
+    "audience": "external_guest",
+    "modifiers": [
+      "guest_present",
+      "broken_inheritance",
+      "stale_site",
+      "ownerless_site"
+    ],
+    "weights": {
+      "sensitivity": {
+        "highly_confidential": 4
+      },
+      "audience": {
+        "external_guest": 3
+      },
+      "reachability": {
+        "direct_grant": 1.0
+      },
+      "modifiers": {
+        "guest_present": 1.2,
+        "broken_inheritance": 1.15,
+        "stale_site": 1.1,
+        "ownerless_site": 1.2
+      }
+    },
+    "evidence": [
+      "unique permissions; outside the site audience: guest-5dccb155",
+      "people outside the intended audience: 1",
+      "label: Highly Confidential [import]",
+      "/Research/Shared Documents/Partner_NDA_lab_results.pdf"
+    ]
+  },
+  {
+    "id": "F-3de5ecf0",
+    "rule": "R005",
+    "title": "Guest with no sign-in for 90+ days can reach confidential content",
+    "site": "site-research",
+    "target": "it-research-nda-results",
+    "severity": "high",
+    "score": 21.86,
+    "sensitivity": "highly_confidential",
+    "audience": "external_guest",
+    "modifiers": [
+      "guest_present",
+      "broken_inheritance",
+      "stale_site",
+      "ownerless_site"
+    ],
+    "weights": {
+      "sensitivity": {
+        "highly_confidential": 4
+      },
+      "audience": {
+        "external_guest": 3
+      },
+      "reachability": {
+        "direct_grant": 1.0
+      },
+      "modifiers": {
+        "guest_present": 1.2,
+        "broken_inheritance": 1.15,
+        "stale_site": 1.1,
+        "ownerless_site": 1.2
+      }
+    },
+    "evidence": [
+      "guest guest-5dccb155 last sign-in 2026-04-02 (242 days)",
+      "unique permission for guest-5dccb155 (read)",
+      "label: Highly Confidential [import]"
+    ]
+  },
+  {
+    "id": "F-4091fcda",
+    "rule": "R003",
+    "title": "Anonymous (\"anyone\") link on non-public content",
+    "site": "site-finance",
+    "target": "it-finance-payment-run",
+    "severity": "high",
+    "score": 15.36,
+    "sensitivity": "highly_confidential",
+    "audience": "anonymous",
+    "modifiers": [
+      "guest_present"
+    ],
+    "weights": {
+      "sensitivity": {
+        "highly_confidential": 4
+      },
+      "audience": {
+        "anonymous": 4
+      },
+      "reachability": {
+        "sharing_link": 0.8
+      },
+      "modifiers": {
+        "guest_present": 1.2
+      }
+    },
+    "evidence": [
+      "anonymous link lnk-04",
+      "label: Highly Confidential [import]",
+      "/Finance/Shared Documents/Payment_run_week48.xlsx"
+    ]
+  },
+  {
+    "id": "F-7717df4a",
+    "rule": "R001",
+    "title": "Everyone except external users can reach confidential content",
+    "site": "site-hr",
+    "target": "it-hr-salary-bands",
+    "severity": "high",
+    "score": 13.8,
+    "sensitivity": "highly_confidential",
+    "audience": "all_internal",
+    "modifiers": [
+      "broken_inheritance"
+    ],
+    "weights": {
+      "sensitivity": {
+        "highly_confidential": 4
+      },
+      "audience": {
+        "all_internal": 3
+      },
+      "reachability": {
+        "direct_grant": 1.0
+      },
+      "modifiers": {
+        "broken_inheritance": 1.15
+      }
+    },
+    "evidence": [
+      "unique permission for eeeu (read)",
+      "label: Highly Confidential [import]",
+      "/HR/Shared Documents/Salary_bands_2027.xlsx"
+    ]
+  },
+  {
+    "id": "F-75333706",
+    "rule": "R004",
+    "title": "Unique permissions reach people outside the site's audience",
+    "site": "site-hr",
+    "target": "it-hr-salary-bands",
+    "severity": "high",
+    "score": 13.8,
+    "sensitivity": "highly_confidential",
+    "audience": "all_internal",
+    "modifiers": [
+      "broken_inheritance"
+    ],
+    "weights": {
+      "sensitivity": {
+        "highly_confidential": 4
+      },
+      "audience": {
+        "all_internal": 3
+      },
+      "reachability": {
+        "direct_grant": 1.0
+      },
+      "modifiers": {
+        "broken_inheritance": 1.15
+      }
+    },
+    "evidence": [
+      "unique permissions; outside the site audience: eeeu",
+      "people outside the intended audience: 44",
+      "label: Highly Confidential [import]",
+      "/HR/Shared Documents/Salary_bands_2027.xlsx"
+    ]
+  },
+  {
+    "id": "F-0f3c0605",
+    "rule": "R006",
+    "title": "Sensitive data pattern found, item not labelled Confidential or higher",
+    "site": "site-finance",
+    "target": "it-finance-supplier-bank",
+    "severity": "high",
+    "score": 10.8,
+    "sensitivity": "confidential",
+    "audience": "external_guest",
+    "modifiers": [
+      "guest_present"
+    ],
+    "weights": {
+      "sensitivity": {
+        "confidential": 3
+      },
+      "audience": {
+        "external_guest": 3
+      },
+      "reachability": {
+        "inherited_grant": 1.0
+      },
+      "modifiers": {
+        "guest_present": 1.2
+      }
+    },
+    "evidence": [
+      "IBAN (DE) checksum-valid: DE29\u202624",
+      "explicit label: none",
+      "/Finance/Shared Documents/Supplier_bank_details.csv"
+    ]
+  },
+  {
+    "id": "F-af6fb0da",
+    "rule": "R007",
+    "title": "Site has no owner or no activity for 180+ days",
+    "site": "site-research",
+    "target": "site-research",
+    "severity": "high",
+    "score": 10.56,
+    "sensitivity": "highly_confidential",
+    "audience": "department_group",
+    "modifiers": [
+      "stale_site",
+      "ownerless_site"
+    ],
+    "weights": {
+      "sensitivity": {
+        "highly_confidential": 4
+      },
+      "audience": {
+        "department_group": 2
+      },
+      "reachability": {
+        "site_membership": 1.0
+      },
+      "modifiers": {
+        "stale_site": 1.1,
+        "ownerless_site": 1.2
+      }
+    },
+    "evidence": [
+      "no site owner recorded",
+      "last activity 2025-10-10 (> 180 days before 2026-11-30)"
+    ]
+  },
+  {
+    "id": "F-d833d35f",
+    "rule": "R008",
+    "title": "Sensitivity unknown, treated as high",
+    "site": "site-research",
+    "target": "it-research-scratch",
+    "severity": "high",
+    "score": 10.56,
+    "sensitivity": "unknown",
+    "audience": "department_group",
+    "modifiers": [
+      "stale_site",
+      "ownerless_site"
+    ],
+    "weights": {
+      "sensitivity": {
+        "unknown": 4
+      },
+      "audience": {
+        "department_group": 2
+      },
+      "reachability": {
+        "inherited_grant": 1.0
+      },
+      "modifiers": {
+        "stale_site": 1.1,
+        "ownerless_site": 1.2
+      }
+    },
+    "evidence": [
+      "no item label, no site default label, no SIT hint",
+      "/Research/Shared Documents/scratch_notes.txt"
+    ]
+  },
+  {
+    "id": "F-c9a02202",
+    "rule": "R002",
+    "title": "Organization-wide sharing link on non-public content",
+    "site": "site-research",
+    "target": "it-research-prototype",
+    "severity": "high",
+    "score": 9.5,
+    "sensitivity": "confidential",
+    "audience": "all_internal",
+    "modifiers": [
+      "stale_site",
+      "ownerless_site"
+    ],
+    "weights": {
+      "sensitivity": {
+        "confidential": 3
+      },
+      "audience": {
+        "all_internal": 3
+      },
+      "reachability": {
+        "sharing_link": 0.8
+      },
+      "modifiers": {
+        "stale_site": 1.1,
+        "ownerless_site": 1.2
+      }
+    },
+    "evidence": [
+      "organization-wide link lnk-05",
+      "label: Confidential [import]",
+      "/Research/Shared Documents/Prototype_X_design_spec.docx"
+    ]
+  },
+  {
+    "id": "F-0087cb7a",
+    "rule": "R004",
+    "title": "Unique permissions reach people outside the site's audience",
+    "site": "site-finance",
+    "target": "it-finance-budget-sales",
+    "severity": "medium",
+    "score": 6.9,
+    "sensitivity": "confidential",
+    "audience": "department_group",
+    "modifiers": [
+      "broken_inheritance"
+    ],
+    "weights": {
+      "sensitivity": {
+        "confidential": 3
+      },
+      "audience": {
+        "department_group": 2
+      },
+      "reachability": {
+        "direct_grant": 1.0
+      },
+      "modifiers": {
+        "broken_inheritance": 1.15
+      }
+    },
+    "evidence": [
+      "unique permissions; outside the site audience: grp-sales",
+      "people outside the intended audience: 16",
+      "label: Confidential [import]",
+      "/Finance/Shared Documents/Budget_2027_sales_view.xlsx"
+    ]
+  }
+]

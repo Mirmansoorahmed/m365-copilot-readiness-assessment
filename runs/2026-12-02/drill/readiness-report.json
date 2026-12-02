@@ -1,0 +1,800 @@
+{
+  "as_of": "2026-11-30",
+  "blast_radius": {
+    "per_site": {
+      "site-finance": {
+        "anyone_link": true,
+        "outside_guests": 1,
+        "outside_internal": 40,
+        "sensitive_items": 11
+      },
+      "site-hr": {
+        "anyone_link": false,
+        "outside_guests": 0,
+        "outside_internal": 44,
+        "sensitive_items": 10
+      },
+      "site-intranet": {
+        "anyone_link": false,
+        "outside_guests": 0,
+        "outside_internal": 0,
+        "sensitive_items": 0
+      },
+      "site-research": {
+        "anyone_link": false,
+        "outside_guests": 1,
+        "outside_internal": 36,
+        "sensitive_items": 10
+      }
+    },
+    "top_users": [
+      {
+        "sensitive_items_outside_own_sites": 9,
+        "user": "guest-4ee33984"
+      },
+      {
+        "sensitive_items_outside_own_sites": 4,
+        "user": "user-e1f35e9c"
+      },
+      {
+        "sensitive_items_outside_own_sites": 4,
+        "user": "user-88510998"
+      },
+      {
+        "sensitive_items_outside_own_sites": 4,
+        "user": "user-d1d94c6e"
+      },
+      {
+        "sensitive_items_outside_own_sites": 4,
+        "user": "user-140e6631"
+      }
+    ]
+  },
+  "disclaimer": "The score ranks remediation work. It is a prioritisation device, not ground truth. The tool is read-only and changed nothing; every action below is a proposal.",
+  "findings": [
+    {
+      "audience": "external_guest",
+      "evidence": [
+        "unique permissions; outside the site audience: guest-5dccb155",
+        "people outside the intended audience: 1",
+        "label: Highly Confidential [import]",
+        "/Research/Shared Documents/Partner_NDA_lab_results.pdf"
+      ],
+      "id": "F-134679fd",
+      "modifiers": [
+        "guest_present",
+        "broken_inheritance",
+        "stale_site",
+        "ownerless_site"
+      ],
+      "rule": "R004",
+      "score": 21.86,
+      "sensitivity": "highly_confidential",
+      "severity": "high",
+      "site": "site-research",
+      "target": "it-research-nda-results",
+      "title": "Unique permissions reach people outside the site's audience",
+      "weights": {
+        "audience": {
+          "external_guest": 3
+        },
+        "modifiers": {
+          "broken_inheritance": 1.15,
+          "guest_present": 1.2,
+          "ownerless_site": 1.2,
+          "stale_site": 1.1
+        },
+        "reachability": {
+          "direct_grant": 1.0
+        },
+        "sensitivity": {
+          "highly_confidential": 4
+        }
+      }
+    },
+    {
+      "audience": "external_guest",
+      "evidence": [
+        "guest guest-5dccb155 last sign-in 2026-04-02 (242 days)",
+        "unique permission for guest-5dccb155 (read)",
+        "label: Highly Confidential [import]"
+      ],
+      "id": "F-3de5ecf0",
+      "modifiers": [
+        "guest_present",
+        "broken_inheritance",
+        "stale_site",
+        "ownerless_site"
+      ],
+      "rule": "R005",
+      "score": 21.86,
+      "sensitivity": "highly_confidential",
+      "severity": "high",
+      "site": "site-research",
+      "target": "it-research-nda-results",
+      "title": "Guest with no sign-in for 90+ days can reach confidential content",
+      "weights": {
+        "audience": {
+          "external_guest": 3
+        },
+        "modifiers": {
+          "broken_inheritance": 1.15,
+          "guest_present": 1.2,
+          "ownerless_site": 1.2,
+          "stale_site": 1.1
+        },
+        "reachability": {
+          "direct_grant": 1.0
+        },
+        "sensitivity": {
+          "highly_confidential": 4
+        }
+      }
+    },
+    {
+      "audience": "anonymous",
+      "evidence": [
+        "anonymous link lnk-04",
+        "label: Highly Confidential [import]",
+        "/Finance/Shared Documents/Payment_run_week48.xlsx"
+      ],
+      "id": "F-4091fcda",
+      "modifiers": [
+        "guest_present"
+      ],
+      "rule": "R003",
+      "score": 15.36,
+      "sensitivity": "highly_confidential",
+      "severity": "high",
+      "site": "site-finance",
+      "target": "it-finance-payment-run",
+      "title": "Anonymous (\"anyone\") link on non-public content",
+      "weights": {
+        "audience": {
+          "anonymous": 4
+        },
+        "modifiers": {
+          "guest_present": 1.2
+        },
+        "reachability": {
+          "sharing_link": 0.8
+        },
+        "sensitivity": {
+          "highly_confidential": 4
+        }
+      }
+    },
+    {
+      "audience": "all_internal",
+      "evidence": [
+        "unique permission for eeeu (read)",
+        "label: Highly Confidential [import]",
+        "/HR/Shared Documents/Salary_bands_2027.xlsx"
+      ],
+      "id": "F-7717df4a",
+      "modifiers": [
+        "broken_inheritance"
+      ],
+      "rule": "R001",
+      "score": 13.8,
+      "sensitivity": "highly_confidential",
+      "severity": "high",
+      "site": "site-hr",
+      "target": "it-hr-salary-bands",
+      "title": "Everyone except external users can reach confidential content",
+      "weights": {
+        "audience": {
+          "all_internal": 3
+        },
+        "modifiers": {
+          "broken_inheritance": 1.15
+        },
+        "reachability": {
+          "direct_grant": 1.0
+        },
+        "sensitivity": {
+          "highly_confidential": 4
+        }
+      }
+    },
+    {
+      "audience": "all_internal",
+      "evidence": [
+        "unique permissions; outside the site audience: eeeu",
+        "people outside the intended audience: 44",
+        "label: Highly Confidential [import]",
+        "/HR/Shared Documents/Salary_bands_2027.xlsx"
+      ],
+      "id": "F-75333706",
+      "modifiers": [
+        "broken_inheritance"
+      ],
+      "rule": "R004",
+      "score": 13.8,
+      "sensitivity": "highly_confidential",
+      "severity": "high",
+      "site": "site-hr",
+      "target": "it-hr-salary-bands",
+      "title": "Unique permissions reach people outside the site's audience",
+      "weights": {
+        "audience": {
+          "all_internal": 3
+        },
+        "modifiers": {
+          "broken_inheritance": 1.15
+        },
+        "reachability": {
+          "direct_grant": 1.0
+        },
+        "sensitivity": {
+          "highly_confidential": 4
+        }
+      }
+    },
+    {
+      "audience": "external_guest",
+      "evidence": [
+        "IBAN (DE) checksum-valid: DE29\u202624",
+        "explicit label: none",
+        "/Finance/Shared Documents/Supplier_bank_details.csv"
+      ],
+      "id": "F-0f3c0605",
+      "modifiers": [
+        "guest_present"
+      ],
+      "rule": "R006",
+      "score": 10.8,
+      "sensitivity": "confidential",
+      "severity": "high",
+      "site": "site-finance",
+      "target": "it-finance-supplier-bank",
+      "title": "Sensitive data pattern found, item not labelled Confidential or higher",
+      "weights": {
+        "audience": {
+          "external_guest": 3
+        },
+        "modifiers": {
+          "guest_present": 1.2
+        },
+        "reachability": {
+          "inherited_grant": 1.0
+        },
+        "sensitivity": {
+          "confidential": 3
+        }
+      }
+    },
+    {
+      "audience": "department_group",
+      "evidence": [
+        "no site owner recorded",
+        "last activity 2025-10-10 (> 180 days before 2026-11-30)"
+      ],
+      "id": "F-af6fb0da",
+      "modifiers": [
+        "stale_site",
+        "ownerless_site"
+      ],
+      "rule": "R007",
+      "score": 10.56,
+      "sensitivity": "highly_confidential",
+      "severity": "high",
+      "site": "site-research",
+      "target": "site-research",
+      "title": "Site has no owner or no activity for 180+ days",
+      "weights": {
+        "audience": {
+          "department_group": 2
+        },
+        "modifiers": {
+          "ownerless_site": 1.2,
+          "stale_site": 1.1
+        },
+        "reachability": {
+          "site_membership": 1.0
+        },
+        "sensitivity": {
+          "highly_confidential": 4
+        }
+      }
+    },
+    {
+      "audience": "department_group",
+      "evidence": [
+        "no item label, no site default label, no SIT hint",
+        "/Research/Shared Documents/scratch_notes.txt"
+      ],
+      "id": "F-d833d35f",
+      "modifiers": [
+        "stale_site",
+        "ownerless_site"
+      ],
+      "rule": "R008",
+      "score": 10.56,
+      "sensitivity": "unknown",
+      "severity": "high",
+      "site": "site-research",
+      "target": "it-research-scratch",
+      "title": "Sensitivity unknown, treated as high",
+      "weights": {
+        "audience": {
+          "department_group": 2
+        },
+        "modifiers": {
+          "ownerless_site": 1.2,
+          "stale_site": 1.1
+        },
+        "reachability": {
+          "inherited_grant": 1.0
+        },
+        "sensitivity": {
+          "unknown": 4
+        }
+      }
+    },
+    {
+      "audience": "all_internal",
+      "evidence": [
+        "organization-wide link lnk-05",
+        "label: Confidential [import]",
+        "/Research/Shared Documents/Prototype_X_design_spec.docx"
+      ],
+      "id": "F-c9a02202",
+      "modifiers": [
+        "stale_site",
+        "ownerless_site"
+      ],
+      "rule": "R002",
+      "score": 9.5,
+      "sensitivity": "confidential",
+      "severity": "high",
+      "site": "site-research",
+      "target": "it-research-prototype",
+      "title": "Organization-wide sharing link on non-public content",
+      "weights": {
+        "audience": {
+          "all_internal": 3
+        },
+        "modifiers": {
+          "ownerless_site": 1.2,
+          "stale_site": 1.1
+        },
+        "reachability": {
+          "sharing_link": 0.8
+        },
+        "sensitivity": {
+          "confidential": 3
+        }
+      }
+    },
+    {
+      "audience": "department_group",
+      "evidence": [
+        "unique permissions; outside the site audience: grp-sales",
+        "people outside the intended audience: 16",
+        "label: Confidential [import]",
+        "/Finance/Shared Documents/Budget_2027_sales_view.xlsx"
+      ],
+      "id": "F-0087cb7a",
+      "modifiers": [
+        "broken_inheritance"
+      ],
+      "rule": "R004",
+      "score": 6.9,
+      "sensitivity": "confidential",
+      "severity": "medium",
+      "site": "site-finance",
+      "target": "it-finance-budget-sales",
+      "title": "Unique permissions reach people outside the site's audience",
+      "weights": {
+        "audience": {
+          "department_group": 2
+        },
+        "modifiers": {
+          "broken_inheritance": 1.15
+        },
+        "reachability": {
+          "direct_grant": 1.0
+        },
+        "sensitivity": {
+          "confidential": 3
+        }
+      }
+    }
+  ],
+  "findings_by_severity": {
+    "high": 9,
+    "low": 0,
+    "medium": 1
+  },
+  "plan": {
+    "actions": 10,
+    "items": [
+      {
+        "approved_by": "CISO, Northwind Advisory (role)",
+        "finding_id": "F-134679fd",
+        "id": "A-01",
+        "kind": "restore_inheritance",
+        "mechanism": "Restore permission inheritance on the item (site access review first)",
+        "order": 1,
+        "owner": "IT workplace team (site has no owner)",
+        "rollback": "Re-apply the unique permissions from the exported permission list",
+        "rule_id": "R004",
+        "score": 21.86,
+        "severity": "high",
+        "site_id": "site-research",
+        "site_name": "Research",
+        "state": "approved",
+        "target_id": "it-research-nda-results"
+      },
+      {
+        "approved_by": "Head of IT Workplace (role)",
+        "finding_id": "F-3de5ecf0",
+        "id": "A-02",
+        "kind": "remove_stale_guest",
+        "mechanism": "Entra ID access review for guest users; remove the stale guest's access",
+        "order": 2,
+        "owner": "guest sponsor / IAM team",
+        "rollback": "Re-invite the guest through the normal guest-sponsor process",
+        "rule_id": "R005",
+        "score": 21.86,
+        "severity": "high",
+        "site_id": "site-research",
+        "site_name": "Research",
+        "state": "approved",
+        "target_id": "it-research-nda-results"
+      },
+      {
+        "approved_by": "CISO, Northwind Advisory (role)",
+        "finding_id": "F-4091fcda",
+        "id": "A-03",
+        "kind": "remove_anonymous_link",
+        "mechanism": "Remove the anonymous link; set site sharing to 'existing guests' or stricter",
+        "order": 3,
+        "owner": "site owner (Finance)",
+        "rollback": "Re-create the link with expiry; restore the previous sharing setting",
+        "rule_id": "R003",
+        "score": 15.36,
+        "severity": "high",
+        "site_id": "site-finance",
+        "site_name": "Finance",
+        "state": "approved",
+        "target_id": "it-finance-payment-run"
+      },
+      {
+        "approved_by": "CISO, Northwind Advisory (role)",
+        "finding_id": "F-7717df4a",
+        "id": "A-04",
+        "kind": "remove_eeeu",
+        "mechanism": "SharePoint Advanced Management: Restricted Content Discovery on the site, then remove the 'Everyone except external users' grant",
+        "order": 4,
+        "owner": "site owner (HR)",
+        "rollback": "Re-add the EEEU grant from the exported permission list; switch RCD off",
+        "rule_id": "R001",
+        "score": 13.8,
+        "severity": "high",
+        "site_id": "site-hr",
+        "site_name": "HR",
+        "state": "approved",
+        "target_id": "it-hr-salary-bands"
+      },
+      {
+        "approved_by": null,
+        "finding_id": "F-75333706",
+        "id": "A-05",
+        "kind": "restore_inheritance",
+        "mechanism": "Restore permission inheritance on the item (site access review first)",
+        "order": 5,
+        "owner": "site owner (HR)",
+        "rollback": "Re-apply the unique permissions from the exported permission list",
+        "rule_id": "R004",
+        "score": 13.8,
+        "severity": "high",
+        "site_id": "site-hr",
+        "site_name": "HR",
+        "state": "proposed",
+        "target_id": "it-hr-salary-bands"
+      },
+      {
+        "approved_by": null,
+        "finding_id": "F-0f3c0605",
+        "id": "A-06",
+        "kind": "apply_label",
+        "mechanism": "Purview auto-labeling policy proposal (simulation mode first); Copilot-scoped DLP proposal for the label",
+        "order": 6,
+        "owner": "data owner",
+        "rollback": "Remove the label or turn the auto-labeling policy off",
+        "rule_id": "R006",
+        "score": 10.8,
+        "severity": "high",
+        "site_id": "site-finance",
+        "site_name": "Finance",
+        "state": "proposed",
+        "target_id": "it-finance-supplier-bank"
+      },
+      {
+        "approved_by": null,
+        "finding_id": "F-af6fb0da",
+        "id": "A-07",
+        "kind": "assign_owner",
+        "mechanism": "Assign a site owner; SAM site ownership and inactive-site policies",
+        "order": 7,
+        "owner": "IT workplace team (interim)",
+        "rollback": "Not needed (ownership change only)",
+        "rule_id": "R007",
+        "score": 10.56,
+        "severity": "high",
+        "site_id": "site-research",
+        "site_name": "Research",
+        "state": "proposed",
+        "target_id": "site-research"
+      },
+      {
+        "approved_by": null,
+        "finding_id": "F-d833d35f",
+        "id": "A-08",
+        "kind": "classify_item",
+        "mechanism": "Owner classifies the item; Purview default label for the library",
+        "order": 8,
+        "owner": "data owner",
+        "rollback": "Remove the label",
+        "rule_id": "R008",
+        "score": 10.56,
+        "severity": "high",
+        "site_id": "site-research",
+        "site_name": "Research",
+        "state": "proposed",
+        "target_id": "it-research-scratch"
+      },
+      {
+        "approved_by": null,
+        "finding_id": "F-c9a02202",
+        "id": "A-09",
+        "kind": "replace_org_link",
+        "mechanism": "Replace the organization-wide link with a link for named people",
+        "order": 9,
+        "owner": "IT workplace team (site has no owner)",
+        "rollback": "Re-create the organization-wide link (old link URL stays in the evidence pack)",
+        "rule_id": "R002",
+        "score": 9.5,
+        "severity": "high",
+        "site_id": "site-research",
+        "site_name": "Research",
+        "state": "proposed",
+        "target_id": "it-research-prototype"
+      },
+      {
+        "approved_by": null,
+        "finding_id": "F-0087cb7a",
+        "id": "A-10",
+        "kind": "restore_inheritance",
+        "mechanism": "Restore permission inheritance on the item (site access review first)",
+        "order": 10,
+        "owner": "site owner (Finance)",
+        "rollback": "Re-apply the unique permissions from the exported permission list",
+        "rule_id": "R004",
+        "score": 6.9,
+        "severity": "medium",
+        "site_id": "site-finance",
+        "site_name": "Finance",
+        "state": "proposed",
+        "target_id": "it-finance-budget-sales"
+      }
+    ],
+    "states": {
+      "approved": 4,
+      "proposed": 6
+    }
+  },
+  "pseudonymised": true,
+  "scan": {
+    "label_detail": "export age 2 days (limit 30)",
+    "label_import": "fresh",
+    "notes": [
+      "Sales: partial (site-sales: still throttled after retry budget)",
+      "Works council: not_assessed (no Sites.Selected read grant for site-works-council)"
+    ],
+    "partial": true
+  },
+  "sites": {
+    "site-finance": {
+      "conditions": [
+        "R004 medium (6.9) on it-finance-budget-sales"
+      ],
+      "decision": "no-go",
+      "name": "Finance",
+      "reasons": [
+        "R003 high (15.36) on it-finance-payment-run",
+        "R006 high (10.8) on it-finance-supplier-bank"
+      ],
+      "wave": 2
+    },
+    "site-hr": {
+      "conditions": [],
+      "decision": "no-go",
+      "name": "HR",
+      "reasons": [
+        "R001 high (13.8) on it-hr-salary-bands",
+        "R004 high (13.8) on it-hr-salary-bands"
+      ],
+      "wave": 3
+    },
+    "site-intranet": {
+      "conditions": [],
+      "decision": "go",
+      "name": "Intranet",
+      "reasons": [],
+      "wave": 1
+    },
+    "site-research": {
+      "conditions": [],
+      "decision": "no-go",
+      "name": "Research",
+      "reasons": [
+        "R004 high (21.86) on it-research-nda-results",
+        "R005 high (21.86) on it-research-nda-results",
+        "R007 high (10.56) on site-research",
+        "R008 high (10.56) on it-research-scratch",
+        "R002 high (9.5) on it-research-prototype"
+      ],
+      "wave": 2
+    },
+    "site-sales": {
+      "conditions": [],
+      "decision": "no-go",
+      "name": "Sales",
+      "reasons": [
+        "partial scan: the collector could not finish this site"
+      ],
+      "wave": 1
+    },
+    "site-works-council": {
+      "conditions": [],
+      "decision": "not assessed",
+      "name": "Works council",
+      "reasons": [
+        "no read grant for this site: it was not assessed and cannot be a go"
+      ],
+      "wave": 3
+    }
+  },
+  "stamp": {
+    "generated_at": "2026-12-02T16:28:55Z",
+    "git_sha": "f1b7f4c46dee",
+    "label_source": "import",
+    "ruleset": "northwind@1.0.0",
+    "run_id": "drill-2026-12-02",
+    "source": "fixtures",
+    "tool_version": "0.1.0"
+  },
+  "suppressed": [],
+  "tenant": "Northwind Advisory (synthetic)",
+  "waves": {
+    "1": {
+      "decision": "no-go",
+      "go": 1,
+      "no_go": 1,
+      "not_assessed": 0,
+      "sites": [
+        "site-intranet",
+        "site-sales"
+      ]
+    },
+    "2": {
+      "decision": "no-go",
+      "go": 0,
+      "no_go": 2,
+      "not_assessed": 0,
+      "sites": [
+        "site-finance",
+        "site-research"
+      ]
+    },
+    "3": {
+      "decision": "no-go",
+      "go": 0,
+      "no_go": 1,
+      "not_assessed": 1,
+      "sites": [
+        "site-hr",
+        "site-works-council"
+      ]
+    }
+  },
+  "what_if": {
+    "after": {
+      "blast": {
+        "site-finance": {
+          "anyone_link": false,
+          "outside_guests": 1,
+          "outside_internal": 0,
+          "sensitive_items": 11
+        },
+        "site-hr": {
+          "anyone_link": false,
+          "outside_guests": 0,
+          "outside_internal": 0,
+          "sensitive_items": 10
+        },
+        "site-intranet": {
+          "anyone_link": false,
+          "outside_guests": 0,
+          "outside_internal": 0,
+          "sensitive_items": 0
+        },
+        "site-research": {
+          "anyone_link": false,
+          "outside_guests": 0,
+          "outside_internal": 0,
+          "sensitive_items": 10
+        }
+      },
+      "decisions": {
+        "site-finance": "go",
+        "site-hr": "go",
+        "site-intranet": "go",
+        "site-research": "go",
+        "site-sales": "no-go",
+        "site-works-council": "not assessed"
+      },
+      "findings": {
+        "high": 0,
+        "low": 0,
+        "medium": 0
+      }
+    },
+    "applied": [
+      "A-01",
+      "A-02",
+      "A-03",
+      "A-04",
+      "A-05",
+      "A-06",
+      "A-07",
+      "A-08",
+      "A-09",
+      "A-10"
+    ],
+    "before": {
+      "blast": {
+        "site-finance": {
+          "anyone_link": true,
+          "outside_guests": 1,
+          "outside_internal": 40,
+          "sensitive_items": 11
+        },
+        "site-hr": {
+          "anyone_link": false,
+          "outside_guests": 0,
+          "outside_internal": 44,
+          "sensitive_items": 10
+        },
+        "site-intranet": {
+          "anyone_link": false,
+          "outside_guests": 0,
+          "outside_internal": 0,
+          "sensitive_items": 0
+        },
+        "site-research": {
+          "anyone_link": false,
+          "outside_guests": 1,
+          "outside_internal": 36,
+          "sensitive_items": 10
+        }
+      },
+      "decisions": {
+        "site-finance": "no-go",
+        "site-hr": "no-go",
+        "site-intranet": "go",
+        "site-research": "no-go",
+        "site-sales": "no-go",
+        "site-works-council": "not assessed"
+      },
+      "findings": {
+        "high": 9,
+        "low": 0,
+        "medium": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "run_id": "demo-2026-12-02",
+  "change_requests": [
+    {
+      "u_action_id": "A-01",
+      "short_description": "[Copilot readiness] R004 on Research: restore inheritance",
+      "description": "Restore permission inheritance on the item (site access review first). Target: it-research-nda-results. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Research",
+      "assignment_group": "IT workplace team (site has no owner)",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "approved",
+      "u_approved_by": "CISO, Northwind Advisory (role)",
+      "backout_plan": "Re-apply the unique permissions from the exported permission list",
+      "u_rule_id": "R004",
+      "u_finding_id": "F-134679fd",
+      "u_score": 21.86,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-02",
+      "short_description": "[Copilot readiness] R005 on Research: remove stale guest",
+      "description": "Entra ID access review for guest users; remove the stale guest's access. Target: it-research-nda-results. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Research",
+      "assignment_group": "guest sponsor / IAM team",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "approved",
+      "u_approved_by": "Head of IT Workplace (role)",
+      "backout_plan": "Re-invite the guest through the normal guest-sponsor process",
+      "u_rule_id": "R005",
+      "u_finding_id": "F-3de5ecf0",
+      "u_score": 21.86,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-03",
+      "short_description": "[Copilot readiness] R003 on Finance: remove anonymous link",
+      "description": "Remove the anonymous link; set site sharing to 'existing guests' or stricter. Target: it-finance-payment-run. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Finance",
+      "assignment_group": "site owner (Finance)",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "approved",
+      "u_approved_by": "CISO, Northwind Advisory (role)",
+      "backout_plan": "Re-create the link with expiry; restore the previous sharing setting",
+      "u_rule_id": "R003",
+      "u_finding_id": "F-4091fcda",
+      "u_score": 15.36,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-04",
+      "short_description": "[Copilot readiness] R001 on HR: remove eeeu",
+      "description": "SharePoint Advanced Management: Restricted Content Discovery on the site, then remove the 'Everyone except external users' grant. Target: it-hr-salary-bands. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: HR",
+      "assignment_group": "site owner (HR)",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "approved",
+      "u_approved_by": "CISO, Northwind Advisory (role)",
+      "backout_plan": "Re-add the EEEU grant from the exported permission list; switch RCD off",
+      "u_rule_id": "R001",
+      "u_finding_id": "F-7717df4a",
+      "u_score": 13.8,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-05",
+      "short_description": "[Copilot readiness] R004 on HR: restore inheritance",
+      "description": "Restore permission inheritance on the item (site access review first). Target: it-hr-salary-bands. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: HR",
+      "assignment_group": "site owner (HR)",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "requested",
+      "u_approved_by": "",
+      "backout_plan": "Re-apply the unique permissions from the exported permission list",
+      "u_rule_id": "R004",
+      "u_finding_id": "F-75333706",
+      "u_score": 13.8,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-06",
+      "short_description": "[Copilot readiness] R006 on Finance: apply label",
+      "description": "Purview auto-labeling policy proposal (simulation mode first); Copilot-scoped DLP proposal for the label. Target: it-finance-supplier-bank. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Finance",
+      "assignment_group": "data owner",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "requested",
+      "u_approved_by": "",
+      "backout_plan": "Remove the label or turn the auto-labeling policy off",
+      "u_rule_id": "R006",
+      "u_finding_id": "F-0f3c0605",
+      "u_score": 10.8,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-07",
+      "short_description": "[Copilot readiness] R007 on Research: assign owner",
+      "description": "Assign a site owner; SAM site ownership and inactive-site policies. Target: site-research. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Research",
+      "assignment_group": "IT workplace team (interim)",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "requested",
+      "u_approved_by": "",
+      "backout_plan": "Not needed (ownership change only)",
+      "u_rule_id": "R007",
+      "u_finding_id": "F-af6fb0da",
+      "u_score": 10.56,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-08",
+      "short_description": "[Copilot readiness] R008 on Research: classify item",
+      "description": "Owner classifies the item; Purview default label for the library. Target: it-research-scratch. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Research",
+      "assignment_group": "data owner",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "requested",
+      "u_approved_by": "",
+      "backout_plan": "Remove the label",
+      "u_rule_id": "R008",
+      "u_finding_id": "F-d833d35f",
+      "u_score": 10.56,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-09",
+      "short_description": "[Copilot readiness] R002 on Research: replace org link",
+      "description": "Replace the organization-wide link with a link for named people. Target: it-research-prototype. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Research",
+      "assignment_group": "IT workplace team (site has no owner)",
+      "risk": "High",
+      "impact": "3 - Low",
+      "approval": "requested",
+      "u_approved_by": "",
+      "backout_plan": "Re-create the organization-wide link (old link URL stays in the evidence pack)",
+      "u_rule_id": "R002",
+      "u_finding_id": "F-c9a02202",
+      "u_score": 9.5,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-10",
+      "short_description": "[Copilot readiness] R004 on Finance: restore inheritance",
+      "description": "Restore permission inheritance on the item (site access review first). Target: it-finance-budget-sales. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Finance",
+      "assignment_group": "site owner (Finance)",
+      "risk": "Moderate",
+      "impact": "3 - Low",
+      "approval": "requested",
+      "u_approved_by": "",
+      "backout_plan": "Re-apply the unique permissions from the exported permission list",
+      "u_rule_id": "R004",
+      "u_finding_id": "F-0087cb7a",
+      "u_score": 6.9,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    },
+    {
+      "u_action_id": "A-11",
+      "short_description": "[Copilot readiness] R002 on Sales: replace org link",
+      "description": "Replace the organization-wide link with a link for named people. Target: it-sales-partner-faq. Proposed by the readiness assessment; read-only tool, the change is carried out by the owner.",
+      "type": "normal",
+      "category": "Microsoft 365",
+      "cmdb_ci": "SharePoint site: Sales",
+      "assignment_group": "site owner (Sales)",
+      "risk": "Moderate",
+      "impact": "3 - Low",
+      "approval": "requested",
+      "u_approved_by": "",
+      "backout_plan": "Re-create the organization-wide link (old link URL stays in the evidence pack)",
+      "u_rule_id": "R002",
+      "u_finding_id": "F-18296896",
+      "u_score": 5.76,
+      "u_run_id": "demo-2026-12-02",
+      "u_ruleset": "northwind@1.0.0"
+    }
+  ],
+  "change_tasks": [
+    {
+      "change_request": "A-01",
+      "order": 1,
+      "short_description": "Implement: Restore permission inheritance on the item (site access review first)",
+      "assignment_group": "IT workplace team (site has no owner)"
+    },
+    {
+      "change_request": "A-01",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-02",
+      "order": 1,
+      "short_description": "Implement: Entra ID access review for guest users; remove the stale guest's access",
+      "assignment_group": "guest sponsor / IAM team"
+    },
+    {
+      "change_request": "A-02",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-03",
+      "order": 1,
+      "short_description": "Implement: Remove the anonymous link; set site sharing to 'existing guests' or stricter",
+      "assignment_group": "site owner (Finance)"
+    },
+    {
+      "change_request": "A-03",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-04",
+      "order": 1,
+      "short_description": "Implement: SharePoint Advanced Management: Restricted Content Discovery on the site, then remove the 'Everyone except external users' grant",
+      "assignment_group": "site owner (HR)"
+    },
+    {
+      "change_request": "A-04",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-05",
+      "order": 1,
+      "short_description": "Implement: Restore permission inheritance on the item (site access review first)",
+      "assignment_group": "site owner (HR)"
+    },
+    {
+      "change_request": "A-05",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-06",
+      "order": 1,
+      "short_description": "Implement: Purview auto-labeling policy proposal (simulation mode first); Copilot-scoped DLP proposal for the label",
+      "assignment_group": "data owner"
+    },
+    {
+      "change_request": "A-06",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-07",
+      "order": 1,
+      "short_description": "Implement: Assign a site owner; SAM site ownership and inactive-site policies",
+      "assignment_group": "IT workplace team (interim)"
+    },
+    {
+      "change_request": "A-07",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-08",
+      "order": 1,
+      "short_description": "Implement: Owner classifies the item; Purview default label for the library",
+      "assignment_group": "data owner"
+    },
+    {
+      "change_request": "A-08",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-09",
+      "order": 1,
+      "short_description": "Implement: Replace the organization-wide link with a link for named people",
+      "assignment_group": "IT workplace team (site has no owner)"
+    },
+    {
+      "change_request": "A-09",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-10",
+      "order": 1,
+      "short_description": "Implement: Restore permission inheritance on the item (site access review first)",
+      "assignment_group": "site owner (Finance)"
+    },
+    {
+      "change_request": "A-10",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    },
+    {
+      "change_request": "A-11",
+      "order": 1,
+      "short_description": "Implement: Replace the organization-wide link with a link for named people",
+      "assignment_group": "site owner (Sales)"
+    },
+    {
+      "change_request": "A-11",
+      "order": 2,
+      "short_description": "Re-scan and attach the evidence",
+      "assignment_group": "Copilot readiness team"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "run_id": "drill-2026-12-02",
+    "generated_at": "2026-12-02T16:28:55Z",
+    "git_sha": "f1b7f4c46dee",
+    "ruleset": "northwind@1.0.0",
+    "source": "fixtures",
+    "label_source": "import",
+    "tool_version": "0.1.0"
+  },
+  "partial_scan": true,
+  "collector": {
+    "read": [
+      "site-intranet",
+      "site-sales",
+      "site-finance",
+      "site-research",
+      "site-hr",
+      "site-works-council"
+    ],
+    "from_checkpoint": []
+  },
+  "label_status": "fresh",
+  "sites": {
+    "Intranet": "go",
+    "Sales": "no-go",
+    "Finance": "no-go",
+    "Research": "no-go",
+    "HR": "no-go",
+    "Works council": "not assessed"
+  },
+  "waves": {
+    "1": "no-go",
+    "2": "no-go",
+    "3": "no-go"
+  },
+  "findings": {
+    "high": 9,
+    "medium": 1,
+    "low": 0
+  },
+  "suppressed": 0,
+  "plan_states": {
+    "approved": 4,
+    "proposed": 6
+  },
+  "refused_decisions": [
+    "A-07: decision by 'Project manager (role)' refused (not an available named approver)"
+  ],
+  "servicenow": {
+    "delivered": false,
+    "records": 10,
+    "tasks": 20,
+    "advanced": [],
+    "cleared_from_queue": []
+  },
+  "siem": {
+    "delivered": false,
+    "events": 17,
+    "buffered_total": 17
+  },
+  "what_if": {
+    "high_before": 9,
+    "high_after": 0,
+    "after": {
+      "site-intranet": "go",
+      "site-sales": "no-go",
+      "site-finance": "go",
+      "site-research": "go",
+      "site-hr": "go",
+      "site-works-council": "not assessed"
+    }
+  }
+}

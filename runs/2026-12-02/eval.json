@@ -1,0 +1,73 @@
+{
+  "ruleset": "northwind@1.0.0",
+  "seed": 7,
+  "per_rule": {
+    "R001": {
+      "expected": 1,
+      "found": 1,
+      "tp": 1,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R002": {
+      "expected": 2,
+      "found": 2,
+      "tp": 2,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R003": {
+      "expected": 1,
+      "found": 1,
+      "tp": 1,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R004": {
+      "expected": 3,
+      "found": 3,
+      "tp": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R005": {
+      "expected": 1,
+      "found": 1,
+      "tp": 1,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R006": {
+      "expected": 1,
+      "found": 1,
+      "tp": 1,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R007": {
+      "expected": 1,
+      "found": 1,
+      "tp": 1,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R008": {
+      "expected": 1,
+      "found": 1,
+      "tp": 1,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "total": {
+    "expected": 11,
+    "found": 11,
+    "tp": 11,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "missed": [],
+  "unexpected": [],
+  "decoys": 6,
+  "decoys_fired": []
+}
