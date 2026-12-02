@@ -111,6 +111,13 @@ def test_cli_fail_closed_drill(tmp_path, capsys):
     assert "PARTIAL SCAN" in (out / "readiness-report.md").read_text()
 
 
+def test_readme_names_all_four_spofs():
+    text = (Path(__file__).resolve().parents[1] / "README.md").read_text().lower()
+    for spof in ("single app registration / certificate", "single collector run", "scoring engine",
+                 "single approver"):
+        assert spof in text
+
+
 def test_operations_doc_names_spofs_and_runbook():
     text = (Path(__file__).resolve().parents[1] / "docs" / "operations.md").read_text()
     for spof in ("Single app registration / certificate", "Single collector run", "Scoring engine",

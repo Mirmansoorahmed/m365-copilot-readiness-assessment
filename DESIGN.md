@@ -1,6 +1,6 @@
 # M365 Copilot Readiness Assessment: enterprise design
 
-M365 Copilot Readiness Assessment. Status: design phase, 2 Dec 2026. Implementation has not started. All illustrations use synthetic data; no live tenant is claimed.
+M365 Copilot Readiness Assessment. Status: design written 1–2 Dec 2026; v0.1 implemented 2 Dec 2026 (see README and `docs/spec/tasks.md`). All data is synthetic; no live tenant is claimed.
 
 Scenario: a Copilot-readiness engagement for **Northwind Advisory** (fictional client, about 1,800 employees, Germany, NIS2 "wichtige Einrichtung", ISO 27001 certified, Entra ID + Purview labels partly deployed, ServiceNow + Sentinel).
 
