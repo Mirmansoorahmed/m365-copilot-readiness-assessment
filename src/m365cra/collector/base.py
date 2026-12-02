@@ -1,0 +1,19 @@
+"""SourceAdapter protocol: the only surface the core uses to read a tenant."""
+from __future__ import annotations
+
+from typing import Iterable, Protocol, runtime_checkable
+
+from m365cra.model import Grant, Item, Label, Link, Principal, Site
+
+
+@runtime_checkable
+class SourceAdapter(Protocol):
+    name: str
+
+    def tenant_info(self) -> dict: ...                       # {"tenant": str, "as_of": "YYYY-MM-DD"}
+    def list_containers(self) -> Iterable[Site]: ...
+    def list_items(self, container_id: str) -> Iterable[Item]: ...
+    def list_grants(self, container_id: str) -> Iterable[Grant]: ...
+    def list_links(self, container_id: str) -> Iterable[Link]: ...
+    def list_principals(self) -> Iterable[Principal]: ...
+    def get_label(self, item_id: str) -> Label | None: ...
